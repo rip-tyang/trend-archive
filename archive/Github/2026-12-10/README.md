@@ -1,0 +1,15 @@
+# Trending
+| Repository | Description | Language | Stars | Forks |
+| --- | --- | --- | --- | --- |
+| [langbot-app/LangBot](https://github.com//langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica | Python | 21,599 | 2,020 |
+| [magnitudedev/magnitude](https://github.com//magnitudedev/magnitude) | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. | Rust | 16,242 | 1,358 |
+| [mksglu/context-mode](https://github.com//mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. | JavaScript | 35,804 | 2,450 |
+| [forcedotcom/sf-skills](https://github.com//forcedotcom/sf-skills) | Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools. | Python | 1,316 | 448 |
+| [NousResearch/hermes-agent](https://github.com//NousResearch/hermes-agent) | The agent that grows with you | Python | 270,146 | 61,689 |
+| [hindsightai/hindsight](https://github.com//hindsightai/hindsight) | Hindsight: Agent Memory That Learns | Python | 69,575 | 8,428 |
+| [XiaomingX/ai-money-maker-handbook](https://github.com//XiaomingX/ai-money-maker-handbook) | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights. | CSS | 10,866 | 994 |
+| [zed-industries/gpui](https://github.com//zed-industries/gpui) | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 | Rust | 4,417 | 137 |
+| [koala73/worldmonitor](https://github.com//koala73/worldmonitor) | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. | TypeScript | 92,197 | 14,457 |
+| [MiniMax-AI/minimax-code](https://github.com//MiniMax-AI/minimax-code) | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints | TypeScript | 2,938 | 378 |
+| [elastic/elasticsearch](https://github.com//elastic/elasticsearch) | Free and Open Source, Distributed, RESTful Search Engine | Java | 79,398 | 26,210 |
+| [PurpleDoubleD/locally-uncensored](https://github.com//PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. | TypeScript | 7,180 | 1,030 |
