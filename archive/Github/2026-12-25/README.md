@@ -1,0 +1,18 @@
+# Trending
+| Repository | Description | Language | Stars | Forks |
+| --- | --- | --- | --- | --- |
+| [Thysrael/Horizon](https://github.com//Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 | Python | 17,495 | 2,511 |
+| [ccch1mneyyy/dsh-Go](https://github.com//ccch1mneyyy/dsh-Go) | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 | Dart | 76,480 | 3,162 |
+| [google-gemini/demolab](https://github.com//google-gemini/demolab) | Skills, prompts, and scripts used to build and reproduce Gemini model demos | JavaScript | 9,796 | 617 |
+| [alibaba/open-code-review](https://github.com//alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. | Go | 61,081 | 4,721 |
+| [mlflow/mlflow](https://github.com//mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. | Python | 30,110 | 6,830 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com//nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. | Python | 171,071 | 17,803 |
+| [kalil0321/reverse-api-engineer](https://github.com//kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. | Python | 10,783 | 1,004 |
+| [Gamer92000/echo-dot-assist](https://github.com//Gamer92000/echo-dot-assist) | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud. | C | 3,520 | 326 |
+| [ccch1mneyyy/dsh-TUI](https://github.com//ccch1mneyyy/dsh-TUI) | DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装 | TypeScript | 9,498 | 457 |
+| [pydantic/monty](https://github.com//pydantic/monty) | A secure Python sandbox, written in Rust, for code written by AI. | Rust | 10,023 | 591 |
+| [armanlife/arman-vpn-client](https://github.com//armanlife/arman-vpn-client) | Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account. | Go | 2,172 | 147 |
+| [thesysdev/openui](https://github.com//thesysdev/openui) | The Open Standard for Generative UI | TypeScript | 25,497 | 1,676 |
+| [BerriAI/litellm](https://github.com//BerriAI/litellm) | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM] | Python | 65,925 | 14,401 |
+| [0x0funky/agent-sprite-forge](https://github.com//0x0funky/agent-sprite-forge) | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. | Python | 7,179 | 720 |
+| [pingdotgg/t3code](https://github.com//pingdotgg/t3code) | The best way to control Claude Code, Codex and more from any computer or phone | TypeScript | 111,596 | 18,433 |
