@@ -23,6 +23,7 @@ from apis import (
     AppleChartsAPI,
 )
 import api as legacy_api
+import backfill
 import save_raw
 
 HISTORICAL_APIS = [BilibiliApi, GithubAPI, YahooFinanceAPI, HuggingFaceAPI]
@@ -417,6 +418,86 @@ class TestAppleChartsPartialFailure(unittest.TestCase):
              patch.object(AppleChartsAPI, "_write_md_for_date"):
             AppleChartsAPI._archive_for_date("archive/AppleCharts/2099-01-01")
         self.assertEqual(mock_get_feed.call_count, len(AppleChartsAPI.FEEDS))
+
+
+class TestBackfill(unittest.TestCase):
+    def test_fear_greed_window_ends_on_day(self):
+        day_ts = lambda d: str(int(datetime(d.year, d.month, d.day, tzinfo=backfill.timezone.utc).timestamp()))
+        history = {
+            "name": "Fear and Greed Index",
+            "data": [{"value": str(i), "timestamp": day_ts(date(2026, 3, 31) - backfill.timedelta(days=i))} for i in range(60)],
+            "metadata": {"error": None},
+        }
+        with patch.object(CryptoFearGreedAPI, "_get_json", return_value=history), \
+             patch.object(CryptoFearGreedAPI, "has_data", return_value=False), \
+             patch("backfill.write_raw_data") as mock_write, \
+             patch.object(CryptoFearGreedAPI, "_write_md_for_date"):
+            backfill.backfill_fear_greed(date(2026, 3, 20), date(2026, 3, 20))
+        data = mock_write.call_args.args[0]["data"]
+        self.assertEqual(len(data), 30)
+        self.assertEqual(data[0]["value"], "11")  # 2026-03-20 is 11 days before 03-31
+        self.assertEqual(data[-1]["value"], "40")
+
+    def test_hf_papers_fills_from_earlier_days(self):
+        lists = {"2026-03-02": [{"paper": {"id": "a"}}], "2026-03-01": [], "2026-02-28": [{"paper": {"id": f"b{i}"}} for i in range(60)]}
+        with patch.object(HuggingFacePapersAPI, "_get_json", side_effect=lambda url: lists.get(url[-10:], [])), \
+             patch.object(HuggingFacePapersAPI, "has_data", return_value=False), \
+             patch("backfill.write_raw_data") as mock_write, \
+             patch.object(HuggingFacePapersAPI, "_write_md_for_date"):
+            backfill.backfill_hf_papers(date(2026, 3, 2), date(2026, 3, 2))
+        papers = mock_write.call_args.args[0]
+        self.assertEqual(len(papers), backfill.HF_PAPERS_PER_DAY)
+        self.assertEqual([p["id"] for p in papers[:2]], ["a", "b0"])
+
+    def test_weibo_uses_next_beijing_day_first_snapshot(self):
+        md = "## 微博 \n### 2026-03-16\n\n" + "".join(f"+ [词{i}](https://s.weibo.com/weibo?q=x&band_rank={i})\n\n" for i in range(1, 80))
+        with patch.object(WeiboAPI, "_get", return_value=md) as mock_get, \
+             patch.object(WeiboAPI, "has_data", return_value=False), \
+             patch("backfill.write_raw_data") as mock_write, \
+             patch.object(WeiboAPI, "_write_md_for_date"):
+            backfill.backfill_weibo(date(2026, 3, 15), date(2026, 3, 15))
+        self.assertIn("2026-03-16.md", mock_get.call_args.args[0])
+        items = mock_write.call_args.args[0]
+        self.assertEqual(len(items), backfill.WEIBO_SNAPSHOT_SIZE)
+        self.assertEqual((items[0]["rank"], items[0]["word"], items[0]["num"]), (1, "词1", None))
+
+    def test_baidu_picks_closest_non_empty_snapshot(self):
+        empty = "\n热搜\n\n小说\n"
+        full = "\n热搜\n1.[置顶标题](https://www.baidu.com/s?wd=a&amp;sa=fyb_news)\n2.[标题](https://www.baidu.com/s?wd=b)\n\n小说\n1.[书](u)\n"
+
+        def fake_get(api, url):
+            # 08:00 New York on 2026-03-15 is 20:00 in Beijing; 20:00 is empty and 19:00 is missing
+            return {"2026-03-15_20.md": empty, "2026-03-15_21.md": full}.get(url.rsplit("/", 1)[-1])
+
+        with patch("backfill._get_or_none", side_effect=fake_get), \
+             patch.object(BaiduAPI, "has_data", return_value=False), \
+             patch("backfill.write_raw_data") as mock_write, \
+             patch.object(BaiduAPI, "_write_md_for_date"):
+            backfill.backfill_baidu(date(2026, 3, 15), date(2026, 3, 15))
+        items = mock_write.call_args.args[0]
+        self.assertEqual([i["rank"] for i in items], ["置顶", "1"])
+        self.assertEqual(items[0]["url"], "https://www.baidu.com/s?wd=a&sa=fyb_news")
+
+    def test_steam_uses_week_containing_day(self):
+        ranks = [
+            {"rank": 1, "item": {"name": "A", "store_url_path": "app/1/A", "is_free": True}, "last_week_rank": 3, "consecutive_weeks": 5},
+            {"rank": 2, "item": {"name": "B", "store_url_path": "app/2/B", "best_purchase_option": {"formatted_original_price": "$9.99", "formatted_final_price": "$4.99"}}, "consecutive_weeks": 1},
+        ]
+        with patch("backfill._steam_weekly_top_sellers", return_value=ranks) as mock_weekly, \
+             patch.object(SteamAPI, "has_data", return_value=False), \
+             patch("backfill.write_raw_data") as mock_write, \
+             patch.object(SteamAPI, "_write_md_for_date"):
+            backfill.backfill_steam(date(2026, 3, 15), date(2026, 3, 16))  # Sunday and Monday
+        mock_weekly.assert_called_once_with(date(2026, 3, 10))  # the Tuesday the week starts
+        top_sellers = mock_write.call_args_list[1].args[0]
+        self.assertEqual(top_sellers[0], {"rank": "1", "name": "A", "url": "https://store.steampowered.com/app/1/A",
+                                          "price": "Free To Play", "rank_change": "▲ 2", "weeks_on_chart": "5"})
+        self.assertEqual((top_sellers[1]["price"], top_sellers[1]["rank_change"]), ("$9.99", "New"))
+        self.assertEqual(mock_write.call_args_list[0].args[0], [])  # most_played has no history
+
+    def test_steam_rank_change(self):
+        self.assertEqual(backfill._steam_rank_change(5, 5), "0")
+        self.assertEqual(backfill._steam_rank_change(8, 5), "▼ 3")
 
 
 if __name__ == "__main__":

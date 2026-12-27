@@ -16,7 +16,10 @@ class HuggingFacePapersAPI(BaseApi):
 
     @classmethod
     def get_daily_papers(cls) -> RAW_DATA_T:
-        papers_data = cls._get_json(cls.BASE_URL)
+        return cls._parse_papers(cls._get_json(cls.BASE_URL))
+
+    @classmethod
+    def _parse_papers(cls, papers_data: List[Dict[str, Any]]) -> RAW_DATA_T:
         parsed = []
         for rank, item in enumerate(papers_data, start=1):
             paper = item.get('paper', {})

@@ -27,6 +27,7 @@ Each day, an automated pipeline queries APIs and platform frontends, generating:
   - [Command Line](#command-line)
   - [Python API](#python-api)
   - [Reading Archived Data](#reading-archived-data)
+  - [Backfilling Past Days](#backfilling-past-days)
 - [Extending / Adding New Sources](#extending--adding-new-sources)
 - [Testing](#testing)
 - [License](#license)
@@ -240,6 +241,25 @@ data = read_json("archive/Github/2026-09-30/trending.json")
 for repo in data:
     print(f"{repo['title']} - {repo['stars']}")
 ```
+
+### Backfilling Past Days
+
+`backfill.py` rebuilds past days from historical sources and writes them in the same archive format as the daily run. Days that already have data are skipped, so it is safe to stop and rerun.
+
+```bash
+python backfill.py <wikipedia|fear_greed|hf_papers|weibo|baidu|steam> 2026-01-01 2026-12-26
+```
+
+How close a backfilled day is to a daily snapshot depends on the source:
+
+| Source | Backfilled from | Differences from a daily snapshot |
+| :--- | :--- | :--- |
+| Wikipedia | Wikimedia pageviews API | None |
+| CryptoFearGreed | alternative.me full history (`limit=0`) | No `time_until_update` |
+| HuggingFacePapers | `daily_papers?date=` for the day, topped up from earlier days to 50 papers | Upvotes and comments are counts at backfill time; ordered by upvotes |
+| Weibo | [iiecho1/hot_searches_for_apps](https://github.com/iiecho1/hot_searches_for_apps) (first snapshot of the next Beijing day, about 11:00 New York time) | No `num`, `tag` or `raw` |
+| Baidu | [Allenyep/baidu_hor_rank_crawler](https://github.com/Allenyep/baidu_hor_rank_crawler) (snapshot closest to 08:00 New York time, when the daily run usually happens) | No `heat` or `desc` |
+| Steam | Steam weekly global top sellers for the week containing the day | Same list for the whole week, week-over-week `rank_change`, current regular price, empty `most_played.json` |
 
 ---
 

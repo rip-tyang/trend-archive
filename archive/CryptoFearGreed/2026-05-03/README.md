@@ -1,0 +1,38 @@
+# Crypto Fear & Greed Index
+
+> **Current Sentiment**: **Neutral** (Score: **47** / 100)
+
+## Historical Trend (Last 30 Days)
+
+| Date | Score (0-100) | Classification |
+| --- | --- | --- |
+| 2026-05-02 | 47 | Neutral |
+| 2026-05-01 | 39 | Fear |
+| 2026-04-30 | 26 | Fear |
+| 2026-04-29 | 29 | Fear |
+| 2026-04-28 | 26 | Fear |
+| 2026-04-27 | 33 | Fear |
+| 2026-04-26 | 47 | Neutral |
+| 2026-04-25 | 33 | Fear |
+| 2026-04-24 | 31 | Fear |
+| 2026-04-23 | 39 | Fear |
+| 2026-04-22 | 46 | Fear |
+| 2026-04-21 | 32 | Fear |
+| 2026-04-20 | 33 | Fear |
+| 2026-04-19 | 29 | Fear |
+| 2026-04-18 | 27 | Fear |
+| 2026-04-17 | 26 | Fear |
+| 2026-04-16 | 21 | Extreme Fear |
+| 2026-04-15 | 23 | Extreme Fear |
+| 2026-04-14 | 23 | Extreme Fear |
+| 2026-04-13 | 21 | Extreme Fear |
+| 2026-04-12 | 12 | Extreme Fear |
+| 2026-04-11 | 16 | Extreme Fear |
+| 2026-04-10 | 15 | Extreme Fear |
+| 2026-04-09 | 16 | Extreme Fear |
+| 2026-04-08 | 14 | Extreme Fear |
+| 2026-04-07 | 17 | Extreme Fear |
+| 2026-04-06 | 11 | Extreme Fear |
+| 2026-04-05 | 13 | Extreme Fear |
+| 2026-04-04 | 12 | Extreme Fear |
+| 2026-04-03 | 11 | Extreme Fear |

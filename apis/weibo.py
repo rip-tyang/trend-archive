@@ -47,7 +47,7 @@ class WeiboAPI(BaseApi):
         for item in items:
             link = f'[{item["word"]}]({item["url"]})'
             tag = item['tag'] or '-'
-            heat = f'{item["num"]:,}' if isinstance(item["num"], int) else str(item["num"])
+            heat = f'{item["num"]:,}' if isinstance(item["num"], int) else str(item["num"] or '-')
             md_str += f'| {item["rank"]} | {link} | {tag} | {heat} | [查看]({item["url"]}) |\n'
 
         write_md(md_str, path.join(loc, 'README.md'))
