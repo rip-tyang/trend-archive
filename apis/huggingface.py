@@ -1,5 +1,6 @@
 from typing import Dict, List, Any
 from os import path
+from bs4 import BeautifulSoup
 
 from apis.base import BaseApi
 from writer import write_raw_data, write_md
@@ -19,7 +20,10 @@ class HuggingFaceAPI(BaseApi):
 
     @classmethod
     def get_trending_model(cls) -> RAW_DATA_T:
-        soup = cls._get_parsed_html(f"{cls.BASE_URL}/{cls.MOST_TRENDING_MODEL}")
+        return cls._parse_trending_model(cls._get_parsed_html(f"{cls.BASE_URL}/{cls.MOST_TRENDING_MODEL}"))
+
+    @classmethod
+    def _parse_trending_model(cls, soup: BeautifulSoup) -> RAW_DATA_T:
         articles = soup.find_all('article')
         trending = []
         for article in articles:
@@ -42,7 +46,10 @@ class HuggingFaceAPI(BaseApi):
 
     @classmethod
     def get_trending_dataset(cls) -> RAW_DATA_T:
-        soup = cls._get_parsed_html(f"{cls.BASE_URL}/{cls.MOST_TRENDING_DATASET}")
+        return cls._parse_trending_dataset(cls._get_parsed_html(f"{cls.BASE_URL}/{cls.MOST_TRENDING_DATASET}"))
+
+    @classmethod
+    def _parse_trending_dataset(cls, soup: BeautifulSoup) -> RAW_DATA_T:
         articles = soup.find_all('article')
         trending = []
         for article in articles:

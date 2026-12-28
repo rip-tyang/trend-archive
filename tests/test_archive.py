@@ -1,3 +1,4 @@
+import json
 import os
 import sys
 import unittest
@@ -499,6 +500,33 @@ class TestBackfill(unittest.TestCase):
         self.assertEqual(backfill._steam_rank_change(5, 5), "0")
         self.assertEqual(backfill._steam_rank_change(8, 5), "▼ 3")
 
+    def test_wayback_snapshots_ordered_by_distance_to_run_time(self):
+        cdx = json.dumps([
+            ["timestamp", "original"],
+            ["20260314233000", "https://github.com/trending"],  # 12.5h before 08:00 New York (12:00 UTC)
+            ["20260315113000", "https://github.com/trending"],
+            ["20260315230000", "https://github.com/trending"],
+            ["20260316000000", "https://github.com/trending"],  # 12h after, still in range
+        ])
+        with patch("backfill._wayback_get", return_value=cdx):
+            snapshots = backfill._wayback_snapshots("https://github.com/trending", [date(2026, 3, 15)])
+        self.assertEqual([u.split("/")[4] for u in snapshots[date(2026, 3, 15)]],
+                         ["20260315113000id_", "20260315230000id_", "20260316000000id_"])
+
+    def test_first_parsed_snapshot_skips_unusable_pages(self):
+        pages = {"a": "<html>error</html>", "b": "<html><p>ok</p></html>"}
+        parse = lambda soup: [p.text for p in soup.find_all("p")]
+        with patch("backfill._wayback_get", side_effect=lambda url: pages[url]):
+            self.assertEqual(backfill._first_parsed_snapshot(["a", "b"], parse), ["ok"])
+    def test_github_ignores_mentions_in_description(self):
+        html = (
+            '<article class="Box-row"><h2><a href="/o/r">o / r</a></h2>'
+            '<p>Thanks <a data-hovercard-type="user" href="https://github.com/x">@x</a></p>'
+            '<a data-hovercard-type="user" href="/y"><img alt="@y" src="avatar"></a></article>'
+        )
+        from bs4 import BeautifulSoup
+        repos = GithubAPI._parse_trending(BeautifulSoup(html, "html.parser"))
+        self.assertEqual([c["name"] for c in repos[0]["contributors"]], ["y"])
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,5 +1,6 @@
 from typing import Dict, List, Any
 from os import path
+from bs4 import BeautifulSoup
 import re
 
 from apis.base import BaseApi
@@ -17,7 +18,10 @@ class GithubAPI(BaseApi):
 
     @classmethod
     def get_trending(cls) -> RAW_DATA_T:
-        soup = cls._get_parsed_html(f"{cls.BASE_URL}/trending")
+        return cls._parse_trending(cls._get_parsed_html(f"{cls.BASE_URL}/trending"))
+
+    @classmethod
+    def _parse_trending(cls, soup: BeautifulSoup) -> RAW_DATA_T:
         articles = soup.find_all('article', class_='Box-row')
         trending_repos = []
         for article in articles:
@@ -40,6 +44,8 @@ class GithubAPI(BaseApi):
             contributors = []
             for contributor_tag in contributors_tag:
                 img_tag = contributor_tag.find('img')
+                if img_tag is None:
+                    continue  # an @mention in the description, not a contributor avatar
                 name = img_tag['alt'].lstrip('@')
                 avatar = img_tag['src']
                 contributors.append({

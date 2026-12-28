@@ -17,7 +17,11 @@ from os import path
 from typing import Callable, Dict, Iterator, List, Optional
 from zoneinfo import ZoneInfo
 
-from apis import BaiduAPI, CryptoFearGreedAPI, HuggingFacePapersAPI, SteamAPI, WeiboAPI, WikipediaAPI
+from bs4 import BeautifulSoup
+
+from apis import (
+    BaiduAPI, BaseApi, CryptoFearGreedAPI, GithubAPI, HuggingFaceAPI, HuggingFacePapersAPI, SteamAPI, WeiboAPI, WikipediaAPI,
+)
 from writer import write_raw_data
 
 # The daily workflow runs with TZ=America/New_York; match it so timestamps render the same
@@ -244,6 +248,102 @@ def backfill_steam(start: date, end: date) -> None:
         SteamAPI._write_md_for_date(loc, [], top_sellers)
 
 
+WAYBACK_CDX_URL = 'https://web.archive.org/cdx/search/cdx?url={url}&from={start:%Y%m%d}&to={end:%Y%m%d}&filter=statuscode:200&fl=timestamp,original&output=json'
+WAYBACK_SNAPSHOT_URL = 'https://web.archive.org/web/{timestamp}id_/{original}'
+# The Wayback Machine refuses connections for a while when hit too fast
+WAYBACK_DELAY_SECONDS = 3
+WAYBACK_BLOCKED_WAIT_SECONDS = 300
+WAYBACK_MAX_ATTEMPTS = 4
+# Only use snapshots taken within this many hours of the usual daily run time
+WAYBACK_MAX_DISTANCE_HOURS = 12
+
+
+class WaybackApi(BaseApi):
+    LOC = 'Wayback'
+
+
+def _wayback_get(url: str) -> str:
+    for attempt in range(1, WAYBACK_MAX_ATTEMPTS + 1):
+        time.sleep(WAYBACK_DELAY_SECONDS)
+        try:
+            return WaybackApi._get(url)
+        except Exception as e:
+            if attempt == WAYBACK_MAX_ATTEMPTS:
+                raise
+            print(f'[Wayback] {type(e).__name__}, waiting {WAYBACK_BLOCKED_WAIT_SECONDS}s', file=sys.stderr)
+            time.sleep(WAYBACK_BLOCKED_WAIT_SECONDS)
+
+
+def _run_time_utc(day: date) -> datetime:
+    return datetime(day.year, day.month, day.day, *RUN_TIME, tzinfo=RUN_TZ).astimezone(timezone.utc)
+
+
+def _wayback_snapshots(url: str, days: List[date]) -> Dict[date, List[str]]:
+    """
+    For each day, the snapshot URLs of `url` ordered by closeness to the usual daily run time,
+    keeping only those within WAYBACK_MAX_DISTANCE_HOURS. One CDX query covers all the days.
+    """
+    if not days:
+        return {}
+    cdx_url = WAYBACK_CDX_URL.format(
+        url=urllib.parse.quote(url, safe=''), start=min(days) - timedelta(days=1), end=max(days) + timedelta(days=1))
+    rows = json.loads(_wayback_get(cdx_url) or '[]')[1:]
+    captures = [
+        (datetime.strptime(ts, '%Y%m%d%H%M%S').replace(tzinfo=timezone.utc), WAYBACK_SNAPSHOT_URL.format(timestamp=ts, original=original))
+        for ts, original in rows
+    ]
+    result = {}
+    for day in days:
+        target = _run_time_utc(day)
+        near = [(abs(t - target), u) for t, u in captures if abs(t - target) <= timedelta(hours=WAYBACK_MAX_DISTANCE_HOURS)]
+        result[day] = [u for _, u in sorted(near)]
+    return result
+
+
+def _first_parsed_snapshot(snapshot_urls: List[str], parse: Callable[[BeautifulSoup], list]) -> list:
+    # Snapshots can be error pages or a changed layout; use the closest one that parses
+    for url in snapshot_urls:
+        try:
+            parsed = parse(BeautifulSoup(_wayback_get(url), 'html.parser'))
+        except Exception as e:
+            print(f'[Wayback] Could not parse {url}: {type(e).__name__}: {e}', file=sys.stderr)
+            continue
+        if parsed:
+            return parsed
+    return []
+
+
+def backfill_github(start: date, end: date) -> None:
+    # Wayback Machine snapshots of github.com/trending, parsed by the daily scraper
+    days = _missing_days(GithubAPI, start, end)
+    for day, snapshot_urls in _wayback_snapshots(f'{GithubAPI.BASE_URL}/trending', days).items():
+        repos = _first_parsed_snapshot(snapshot_urls, GithubAPI._parse_trending)
+        if not repos:
+            print(f'[Github] No usable snapshot for {day}', file=sys.stderr)
+            continue
+        loc = GithubAPI.get_archive_dir(day)
+        write_raw_data(repos, path.join(loc, 'trending.json'))
+        GithubAPI._write_md_for_date(loc, repos)
+
+
+def backfill_huggingface(start: date, end: date) -> None:
+    # Wayback Machine snapshots of the trending models and datasets pages. Datasets are
+    # rarely archived, so a day with only one of the two is saved with the other empty.
+    days = _missing_days(HuggingFaceAPI, start, end)
+    model_snapshots = _wayback_snapshots(f'{HuggingFaceAPI.BASE_URL}/{HuggingFaceAPI.MOST_TRENDING_MODEL}', days)
+    dataset_snapshots = _wayback_snapshots(f'{HuggingFaceAPI.BASE_URL}/{HuggingFaceAPI.MOST_TRENDING_DATASET}', days)
+    for day in days:
+        models = _first_parsed_snapshot(model_snapshots[day], HuggingFaceAPI._parse_trending_model)
+        datasets = _first_parsed_snapshot(dataset_snapshots[day], HuggingFaceAPI._parse_trending_dataset)
+        if not models and not datasets:
+            print(f'[HuggingFace] No usable snapshot for {day}', file=sys.stderr)
+            continue
+        loc = HuggingFaceAPI.get_archive_dir(day)
+        write_raw_data(models, path.join(loc, 'trending_model.json'))
+        write_raw_data(datasets, path.join(loc, 'trending_dataset.json'))
+        HuggingFaceAPI._write_md_for_date(loc, models, datasets)
+
+
 BACKFILLS: Dict[str, Callable[[date, date], None]] = {
     'wikipedia': backfill_wikipedia,
     'fear_greed': backfill_fear_greed,
@@ -251,6 +351,8 @@ BACKFILLS: Dict[str, Callable[[date, date], None]] = {
     'weibo': backfill_weibo,
     'baidu': backfill_baidu,
     'steam': backfill_steam,
+    'github': backfill_github,
+    'huggingface': backfill_huggingface,
 }
 
 
