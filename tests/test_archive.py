@@ -527,6 +527,21 @@ class TestBackfill(unittest.TestCase):
         from bs4 import BeautifulSoup
         repos = GithubAPI._parse_trending(BeautifulSoup(html, "html.parser"))
         self.assertEqual([c["name"] for c in repos[0]["contributors"]], ["y"])
+    def test_polymarket_homepage_parse(self):
+        def event(i, vol):
+            return {"id": str(i), "slug": f"e{i}", "title": f"E{i}", "volume": 10.0, "volume24hr": vol, "negRisk": False,
+                    "markets": [{"id": "m", "outcomes": '["Yes", "No"]', "outcomePrices": '["0.3", "0.7"]', "volume_num": 5.0}]}
+        next_data = {"props": {"pageProps": {"dehydratedState": {"queries": [
+            {"queryKey": ["events", "featured", ""], "state": {"data": {"pages": [{"events": [event(9, 999.0)]}]}}},
+            {"queryKey": ["events", "homepageFilters", False, None, None, None, "volume_24hr", "active", None, "0"],
+             "state": {"data": {"pages": [{"events": [event(1, 5.0), event(2, 50.0)]}]}}},
+        ]}}}}
+        from bs4 import BeautifulSoup
+        html = f'<script id="__NEXT_DATA__" type="application/json">{json.dumps(next_data)}</script>'
+        events = backfill._parse_polymarket_homepage(BeautifulSoup(html, "html.parser"))
+        self.assertEqual([e["id"] for e in events], ["2", "1"])  # featured ignored, sorted by 24h volume
+        self.assertIsNone(events[0]["marketCount"])
+        self.assertEqual(events[0]["markets"][0]["volumeNum"], 5.0)
 
 if __name__ == "__main__":
     unittest.main()

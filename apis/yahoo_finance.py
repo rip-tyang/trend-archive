@@ -1,5 +1,6 @@
 from typing import Dict, List, Any
 from os import path
+from bs4 import BeautifulSoup
 import json
 
 from apis.base import BaseApi
@@ -20,7 +21,11 @@ class YahooFinanceAPI(BaseApi):
             return cls._get_json('https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?count=200&formatted=true&scrIds=MOST_ACTIVES&sortField=&sortType=&start=0&useRecordsResponse=true&fields=symbol%2CshortName&lang=en-US&region=US')['finance']['result'][0]['records']
         except ValueError as e:
             print(f'{e}, Failed to get via API, try parsing HTML...')
-        soup = cls._get_parsed_html('https://finance.yahoo.com/markets/stocks/most-active/?start=0&count=200&guccounter=1')
+        return cls._parse_most_active_html(
+            cls._get_parsed_html('https://finance.yahoo.com/markets/stocks/most-active/?start=0&count=200&guccounter=1'))
+
+    @classmethod
+    def _parse_most_active_html(cls, soup: BeautifulSoup) -> RAW_DATA_T:
         script_tags = soup.find_all('script')
         target_script = [script for script in script_tags if script.get('data-url') and 'MOST_ACTIVES' in script.get('data-url')]
         if len(target_script) != 1:

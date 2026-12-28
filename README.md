@@ -247,7 +247,7 @@ for repo in data:
 `backfill.py` rebuilds past days from historical sources and writes them in the same archive format as the daily run. Days that already have data are skipped, so it is safe to stop and rerun.
 
 ```bash
-python backfill.py <wikipedia|fear_greed|hf_papers|weibo|baidu|steam|github|huggingface> 2026-01-01 2026-12-26
+python backfill.py <wikipedia|fear_greed|hf_papers|weibo|baidu|steam|github|huggingface|stock|polymarket> 2026-01-01 2026-12-26
 ```
 
 How close a backfilled day is to a daily snapshot depends on the source:
@@ -261,6 +261,8 @@ How close a backfilled day is to a daily snapshot depends on the source:
 | Baidu | [Allenyep/baidu_hor_rank_crawler](https://github.com/Allenyep/baidu_hor_rank_crawler) (snapshot closest to 08:00 New York time, when the daily run usually happens) | No `heat` or `desc` |
 | Github | Wayback Machine snapshots of `github.com/trending` closest to 08:00 New York time | Snapshot time differs from the daily run |
 | HuggingFace | Wayback Machine snapshots of the trending models / datasets pages | Datasets are rarely archived, so `trending_dataset.json` is usually empty |
+| Stock | Wayback Machine snapshots of Yahoo's most-active page (same embedded screener records) | Snapshot time differs from the daily run |
+| Polymarket | Wayback Machine snapshots of the `polymarket.com` homepage | Top 20-30 events instead of 50, at most 5 markets each, no `marketCount`, `liquidity`, `openInterest`, `commentCount`, `volume1wk` or market price changes |
 | Steam | Steam weekly global top sellers for the week containing the day | Same list for the whole week, week-over-week `rank_change`, current regular price, empty `most_played.json` |
 
 ---

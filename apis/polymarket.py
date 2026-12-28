@@ -97,7 +97,7 @@ class PolymarketAPI(BaseApi):
             link = f'[{title}]({cls.EVENT_URL.format(slug=e["slug"])})' if e.get('slug') else title
             md_str += (
                 f'| {rank} | {link} | {cls._md_escape(cls._leading(e))} | {cls._fmt_usd(e["volume24hr"])} '
-                f'| {cls._fmt_usd(e["volume"])} | {e["marketCount"]} |\n'
+                f'| {cls._fmt_usd(e["volume"])} | {e["marketCount"] if e["marketCount"] is not None else "-"} |\n'
             )
         write_md(md_str, path.join(loc, 'README.md'))
 

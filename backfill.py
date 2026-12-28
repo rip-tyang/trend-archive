@@ -20,7 +20,8 @@ from zoneinfo import ZoneInfo
 from bs4 import BeautifulSoup
 
 from apis import (
-    BaiduAPI, BaseApi, CryptoFearGreedAPI, GithubAPI, HuggingFaceAPI, HuggingFacePapersAPI, SteamAPI, WeiboAPI, WikipediaAPI,
+    BaiduAPI, BaseApi, CryptoFearGreedAPI, GithubAPI, HuggingFaceAPI, HuggingFacePapersAPI, PolymarketAPI, SteamAPI,
+    WeiboAPI, WikipediaAPI, YahooFinanceAPI,
 )
 from writer import write_raw_data
 
@@ -344,6 +345,55 @@ def backfill_huggingface(start: date, end: date) -> None:
         HuggingFaceAPI._write_md_for_date(loc, models, datasets)
 
 
+def backfill_stock(start: date, end: date) -> None:
+    # Wayback Machine snapshots of Yahoo's most-active page, which embeds the same
+    # screener records the daily run saves (the top 25)
+    days = _missing_days(YahooFinanceAPI, start, end)
+    snapshots = _wayback_snapshots('https://finance.yahoo.com/markets/stocks/most-active/', days)
+    for day, snapshot_urls in snapshots.items():
+        stocks = _first_parsed_snapshot(snapshot_urls, YahooFinanceAPI._parse_most_active_html)
+        if not stocks:
+            print(f'[Stock] No usable snapshot for {day}', file=sys.stderr)
+            continue
+        loc = YahooFinanceAPI.get_archive_dir(day)
+        write_raw_data(stocks, path.join(loc, 'trending.json'))
+        YahooFinanceAPI._write_md_for_date(loc, stocks)
+
+
+def _parse_polymarket_homepage(soup: BeautifulSoup) -> list:
+    # The homepage embeds its first page of events sorted by 24h volume in __NEXT_DATA__,
+    # each with up to 5 markets. Markets there carry volume_num instead of volumeNum.
+    next_data = json.loads(soup.find('script', id='__NEXT_DATA__').text)
+    events = []
+    for query in next_data['props']['pageProps']['dehydratedState']['queries']:
+        key = query.get('queryKey') or []
+        if key[:2] == ['events', 'homepageFilters'] and 'volume_24hr' in key:
+            for page in query['state']['data']['pages']:
+                events += page['events']
+    parsed = []
+    for event in sorted(events, key=lambda e: -float(e.get('volume24hr') or 0))[:50]:
+        markets = [dict(m, volumeNum=m.get('volumeNum', m.get('volume_num'))) for m in event.get('markets') or []]
+        item = PolymarketAPI._parse_event(dict(event, markets=markets))
+        item['marketCount'] = None  # only the first few markets are on the homepage
+        parsed.append(item)
+    return parsed
+
+
+def backfill_polymarket(start: date, end: date) -> None:
+    # Wayback Machine snapshots of the polymarket.com homepage: the top 20-30 events by
+    # 24h volume rather than 50, with at most 5 markets each and no total market count.
+    # liquidity, openInterest, commentCount, volume1wk and market price changes are not there.
+    days = _missing_days(PolymarketAPI, start, end)
+    for day, snapshot_urls in _wayback_snapshots('https://polymarket.com/', days).items():
+        events = _first_parsed_snapshot(snapshot_urls, _parse_polymarket_homepage)
+        if not events:
+            print(f'[Polymarket] No usable snapshot for {day}', file=sys.stderr)
+            continue
+        loc = PolymarketAPI.get_archive_dir(day)
+        write_raw_data(events, path.join(loc, 'top_events.json'))
+        PolymarketAPI._write_md_for_date(loc, events)
+
+
 BACKFILLS: Dict[str, Callable[[date, date], None]] = {
     'wikipedia': backfill_wikipedia,
     'fear_greed': backfill_fear_greed,
@@ -353,6 +403,8 @@ BACKFILLS: Dict[str, Callable[[date, date], None]] = {
     'steam': backfill_steam,
     'github': backfill_github,
     'huggingface': backfill_huggingface,
+    'stock': backfill_stock,
+    'polymarket': backfill_polymarket,
 }
 
 
