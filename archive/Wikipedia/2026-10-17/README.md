@@ -1,104 +1,104 @@
-# Wikipedia Top Pageviews (English)
+# Wikipedia Top Pageviews (English) - 2026-10-17
 
 | Rank | Article | Daily Pageviews | Link |
 | --- | --- | --- | --- |
-| 1 | [Main Page](https://en.wikipedia.org/wiki/Main_Page) | 6,269,720 | [Article](https://en.wikipedia.org/wiki/Main_Page) |
-| 2 | [Special:Search](https://en.wikipedia.org/wiki/Special:Search) | 820,156 | [Article](https://en.wikipedia.org/wiki/Special:Search) |
-| 3 | [Wikipedia:Featured pictures](https://en.wikipedia.org/wiki/Wikipedia:Featured_pictures) | 562,952 | [Article](https://en.wikipedia.org/wiki/Wikipedia:Featured_pictures) |
-| 4 | [GBU-43/B MOAB](https://en.wikipedia.org/wiki/GBU-43/B_MOAB) | 453,110 | [Article](https://en.wikipedia.org/wiki/GBU-43/B_MOAB) |
-| 5 | [Katie Zacharia](https://en.wikipedia.org/wiki/Katie_Zacharia) | 428,191 | [Article](https://en.wikipedia.org/wiki/Katie_Zacharia) |
-| 6 | [Jailer 2](https://en.wikipedia.org/wiki/Jailer_2) | 341,702 | [Article](https://en.wikipedia.org/wiki/Jailer_2) |
-| 7 | [Bigg Boss (Hindi TV series) season 20](https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20) | 234,663 | [Article](https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20) |
-| 8 | [RJ Mitte](https://en.wikipedia.org/wiki/RJ_Mitte) | 185,306 | [Article](https://en.wikipedia.org/wiki/RJ_Mitte) |
-| 9 | [Mathematics](https://en.wikipedia.org/wiki/Mathematics) | 160,732 | [Article](https://en.wikipedia.org/wiki/Mathematics) |
-| 10 | [List of equations](https://en.wikipedia.org/wiki/List_of_equations) | 156,839 | [Article](https://en.wikipedia.org/wiki/List_of_equations) |
-| 11 | [Imran Khan (film actor)](https://en.wikipedia.org/wiki/Imran_Khan_(film_actor)) | 143,474 | [Article](https://en.wikipedia.org/wiki/Imran_Khan_(film_actor)) |
-| 12 | [Nidal Hasan](https://en.wikipedia.org/wiki/Nidal_Hasan) | 137,761 | [Article](https://en.wikipedia.org/wiki/Nidal_Hasan) |
-| 13 | [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) | 130,252 | [Article](https://en.wikipedia.org/wiki/Deaths_in_2026) |
-| 14 | [VisionQuest](https://en.wikipedia.org/wiki/VisionQuest) | 122,179 | [Article](https://en.wikipedia.org/wiki/VisionQuest) |
-| 15 | [Street Fighter (2026 film)](https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)) | 113,060 | [Article](https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)) |
-| 16 | [Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos) | 107,382 | [Article](https://en.wikipedia.org/wiki/Jeff_Bezos) |
-| 17 | [Kimberly Guilfoyle](https://en.wikipedia.org/wiki/Kimberly_Guilfoyle) | 106,358 | [Article](https://en.wikipedia.org/wiki/Kimberly_Guilfoyle) |
-| 18 | [Carrie (miniseries)](https://en.wikipedia.org/wiki/Carrie_(miniseries)) | 103,066 | [Article](https://en.wikipedia.org/wiki/Carrie_(miniseries)) |
-| 19 | [James Talarico](https://en.wikipedia.org/wiki/James_Talarico) | 98,368 | [Article](https://en.wikipedia.org/wiki/James_Talarico) |
-| 20 | [Ilhan Omar](https://en.wikipedia.org/wiki/Ilhan_Omar) | 83,752 | [Article](https://en.wikipedia.org/wiki/Ilhan_Omar) |
-| 21 | [Limonene](https://en.wikipedia.org/wiki/Limonene) | 78,147 | [Article](https://en.wikipedia.org/wiki/Limonene) |
-| 22 | [.xxx](https://en.wikipedia.org/wiki/.xxx) | 76,383 | [Article](https://en.wikipedia.org/wiki/.xxx) |
-| 23 | [Neatsville, Kentucky](https://en.wikipedia.org/wiki/Neatsville,_Kentucky) | 74,324 | [Article](https://en.wikipedia.org/wiki/Neatsville,_Kentucky) |
-| 24 | [Below (miniseries)](https://en.wikipedia.org/wiki/Below_(miniseries)) | 74,114 | [Article](https://en.wikipedia.org/wiki/Below_(miniseries)) |
-| 25 | [Crystal Lake (TV series)](https://en.wikipedia.org/wiki/Crystal_Lake_(TV_series)) | 72,400 | [Article](https://en.wikipedia.org/wiki/Crystal_Lake_(TV_series)) |
-| 26 | [Christopher Coke](https://en.wikipedia.org/wiki/Christopher_Coke) | 71,020 | [Article](https://en.wikipedia.org/wiki/Christopher_Coke) |
-| 27 | [Hilary Swank](https://en.wikipedia.org/wiki/Hilary_Swank) | 65,089 | [Article](https://en.wikipedia.org/wiki/Hilary_Swank) |
-| 28 | [Jake Bauers](https://en.wikipedia.org/wiki/Jake_Bauers) | 63,765 | [Article](https://en.wikipedia.org/wiki/Jake_Bauers) |
-| 29 | [Whalefall (film)](https://en.wikipedia.org/wiki/Whalefall_(film)) | 63,480 | [Article](https://en.wikipedia.org/wiki/Whalefall_(film)) |
-| 30 | [Ansel Adams](https://en.wikipedia.org/wiki/Ansel_Adams) | 62,975 | [Article](https://en.wikipedia.org/wiki/Ansel_Adams) |
-| 31 | [Karoline Leavitt](https://en.wikipedia.org/wiki/Karoline_Leavitt) | 61,949 | [Article](https://en.wikipedia.org/wiki/Karoline_Leavitt) |
-| 32 | [Portal:Current events](https://en.wikipedia.org/wiki/Portal:Current_events) | 60,664 | [Article](https://en.wikipedia.org/wiki/Portal:Current_events) |
-| 33 | [Anna's Archive](https://en.wikipedia.org/wiki/Anna's_Archive) | 59,563 | [Article](https://en.wikipedia.org/wiki/Anna's_Archive) |
-| 34 | [Lizzie Borden](https://en.wikipedia.org/wiki/Lizzie_Borden) | 59,106 | [Article](https://en.wikipedia.org/wiki/Lizzie_Borden) |
-| 35 | [Love of Your Life (film)](https://en.wikipedia.org/wiki/Love_of_Your_Life_(film)) | 58,527 | [Article](https://en.wikipedia.org/wiki/Love_of_Your_Life_(film)) |
-| 36 | [United States](https://en.wikipedia.org/wiki/United_States) | 57,261 | [Article](https://en.wikipedia.org/wiki/United_States) |
-| 37 | [Animals (2026 film)](https://en.wikipedia.org/wiki/Animals_(2026_film)) | 57,157 | [Article](https://en.wikipedia.org/wiki/Animals_(2026_film)) |
-| 38 | [Digger (2026 film)](https://en.wikipedia.org/wiki/Digger_(2026_film)) | 56,661 | [Article](https://en.wikipedia.org/wiki/Digger_(2026_film)) |
-| 39 | [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) | 55,448 | [Article](https://en.wikipedia.org/wiki/ChatGPT) |
-| 40 | [Drishyam: The Conclusion](https://en.wikipedia.org/wiki/Drishyam:_The_Conclusion) | 55,416 | [Article](https://en.wikipedia.org/wiki/Drishyam:_The_Conclusion) |
-| 41 | [Elizabeth Holmes](https://en.wikipedia.org/wiki/Elizabeth_Holmes) | 54,763 | [Article](https://en.wikipedia.org/wiki/Elizabeth_Holmes) |
-| 42 | [Jeffrey Donaldson](https://en.wikipedia.org/wiki/Jeffrey_Donaldson) | 54,739 | [Article](https://en.wikipedia.org/wiki/Jeffrey_Donaldson) |
-| 43 | [Mike Tyson](https://en.wikipedia.org/wiki/Mike_Tyson) | 54,585 | [Article](https://en.wikipedia.org/wiki/Mike_Tyson) |
-| 44 | [You Can See Everything](https://en.wikipedia.org/wiki/You_Can_See_Everything) | 53,782 | [Article](https://en.wikipedia.org/wiki/You_Can_See_Everything) |
-| 45 | [Lekha Washington](https://en.wikipedia.org/wiki/Lekha_Washington) | 53,132 | [Article](https://en.wikipedia.org/wiki/Lekha_Washington) |
-| 46 | [List of S&P 500 companies](https://en.wikipedia.org/wiki/List_of_S&P_500_companies) | 52,782 | [Article](https://en.wikipedia.org/wiki/List_of_S&P_500_companies) |
-| 47 | [Russell Brand](https://en.wikipedia.org/wiki/Russell_Brand) | 52,141 | [Article](https://en.wikipedia.org/wiki/Russell_Brand) |
-| 48 | [XXX (2002 film)](https://en.wikipedia.org/wiki/XXX_(2002_film)) | 52,103 | [Article](https://en.wikipedia.org/wiki/XXX_(2002_film)) |
-| 49 | [Hannah Fry](https://en.wikipedia.org/wiki/Hannah_Fry) | 52,038 | [Article](https://en.wikipedia.org/wiki/Hannah_Fry) |
-| 50 | [Julia Stiles](https://en.wikipedia.org/wiki/Julia_Stiles) | 51,814 | [Article](https://en.wikipedia.org/wiki/Julia_Stiles) |
-| 51 | [East of Eden (2026 miniseries)](https://en.wikipedia.org/wiki/East_of_Eden_(2026_miniseries)) | 51,632 | [Article](https://en.wikipedia.org/wiki/East_of_Eden_(2026_miniseries)) |
-| 52 | [Bigg Boss (Hindi TV series)](https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)) | 51,509 | [Article](https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)) |
-| 53 | [2009 Fort Hood shooting](https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting) | 50,933 | [Article](https://en.wikipedia.org/wiki/2009_Fort_Hood_shooting) |
-| 54 | [East of Eden (novel)](https://en.wikipedia.org/wiki/East_of_Eden_(novel)) | 50,131 | [Article](https://en.wikipedia.org/wiki/East_of_Eden_(novel)) |
-| 55 | [Christa Pike](https://en.wikipedia.org/wiki/Christa_Pike) | 46,921 | [Article](https://en.wikipedia.org/wiki/Christa_Pike) |
-| 56 | [Michael Sheen](https://en.wikipedia.org/wiki/Michael_Sheen) | 46,189 | [Article](https://en.wikipedia.org/wiki/Michael_Sheen) |
-| 57 | [Clayface (film)](https://en.wikipedia.org/wiki/Clayface_(film)) | 45,220 | [Article](https://en.wikipedia.org/wiki/Clayface_(film)) |
-| 58 | [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia) | 45,073 | [Article](https://en.wikipedia.org/wiki/Wikipedia) |
-| 59 | [Neha Bora](https://en.wikipedia.org/wiki/Neha_Bora) | 44,957 | [Article](https://en.wikipedia.org/wiki/Neha_Bora) |
-| 60 | [Josie Totah](https://en.wikipedia.org/wiki/Josie_Totah) | 43,225 | [Article](https://en.wikipedia.org/wiki/Josie_Totah) |
-| 61 | [Jailer (2023 Tamil film)](https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)) | 42,879 | [Article](https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)) |
-| 62 | [Milwaukee Brewers](https://en.wikipedia.org/wiki/Milwaukee_Brewers) | 42,401 | [Article](https://en.wikipedia.org/wiki/Milwaukee_Brewers) |
-| 63 | [Slow Horses](https://en.wikipedia.org/wiki/Slow_Horses) | 42,352 | [Article](https://en.wikipedia.org/wiki/Slow_Horses) |
-| 64 | [Josh Hartnett](https://en.wikipedia.org/wiki/Josh_Hartnett) | 41,249 | [Article](https://en.wikipedia.org/wiki/Josh_Hartnett) |
-| 65 | [The Celebrity Traitors series 2](https://en.wikipedia.org/wiki/The_Celebrity_Traitors_series_2) | 40,679 | [Article](https://en.wikipedia.org/wiki/The_Celebrity_Traitors_series_2) |
-| 66 | [File:Traffic Sign GR - KOK 2009 - R-54.svg](https://en.wikipedia.org/wiki/File:Traffic_Sign_GR_-_KOK_2009_-_R-54.svg) | 39,468 | [Article](https://en.wikipedia.org/wiki/File:Traffic_Sign_GR_-_KOK_2009_-_R-54.svg) |
-| 67 | [Mariko Aoki phenomenon](https://en.wikipedia.org/wiki/Mariko_Aoki_phenomenon) | 39,119 | [Article](https://en.wikipedia.org/wiki/Mariko_Aoki_phenomenon) |
-| 68 | [XXXX (beer)](https://en.wikipedia.org/wiki/XXXX_(beer)) | 38,991 | [Article](https://en.wikipedia.org/wiki/XXXX_(beer)) |
-| 69 | [Abdul El-Sayed](https://en.wikipedia.org/wiki/Abdul_El-Sayed) | 38,340 | [Article](https://en.wikipedia.org/wiki/Abdul_El-Sayed) |
-| 70 | [YouTube](https://en.wikipedia.org/wiki/YouTube) | 38,126 | [Article](https://en.wikipedia.org/wiki/YouTube) |
-| 71 | [Ted Kaczynski](https://en.wikipedia.org/wiki/Ted_Kaczynski) | 37,996 | [Article](https://en.wikipedia.org/wiki/Ted_Kaczynski) |
-| 71 | [.xyz](https://en.wikipedia.org/wiki/.xyz) | 37,996 | [Article](https://en.wikipedia.org/wiki/.xyz) |
-| 73 | [The Diplomat (American TV series)](https://en.wikipedia.org/wiki/The_Diplomat_(American_TV_series)) | 37,953 | [Article](https://en.wikipedia.org/wiki/The_Diplomat_(American_TV_series)) |
-| 74 | [Kelly Loeffler](https://en.wikipedia.org/wiki/Kelly_Loeffler) | 37,071 | [Article](https://en.wikipedia.org/wiki/Kelly_Loeffler) |
-| 75 | [Donald Trump](https://en.wikipedia.org/wiki/Donald_Trump) | 36,774 | [Article](https://en.wikipedia.org/wiki/Donald_Trump) |
-| 76 | [Murder of Ankita Bhandari](https://en.wikipedia.org/wiki/Murder_of_Ankita_Bhandari) | 36,632 | [Article](https://en.wikipedia.org/wiki/Murder_of_Ankita_Bhandari) |
-| 77 | [Amelia Earhart](https://en.wikipedia.org/wiki/Amelia_Earhart) | 35,285 | [Article](https://en.wikipedia.org/wiki/Amelia_Earhart) |
-| 78 | [2026 United States elections](https://en.wikipedia.org/wiki/2026_United_States_elections) | 35,189 | [Article](https://en.wikipedia.org/wiki/2026_United_States_elections) |
-| 79 | [Shane Gillis](https://en.wikipedia.org/wiki/Shane_Gillis) | 34,737 | [Article](https://en.wikipedia.org/wiki/Shane_Gillis) |
-| 80 | [Tomato soup cake](https://en.wikipedia.org/wiki/Tomato_soup_cake) | 34,228 | [Article](https://en.wikipedia.org/wiki/Tomato_soup_cake) |
-| 81 | [Susan Dell](https://en.wikipedia.org/wiki/Susan_Dell) | 34,173 | [Article](https://en.wikipedia.org/wiki/Susan_Dell) |
-| 82 | [Narnia: The Magician's Nephew](https://en.wikipedia.org/wiki/Narnia:_The_Magician's_Nephew) | 33,617 | [Article](https://en.wikipedia.org/wiki/Narnia:_The_Magician's_Nephew) |
-| 83 | [Blake Snell](https://en.wikipedia.org/wiki/Blake_Snell) | 33,505 | [Article](https://en.wikipedia.org/wiki/Blake_Snell) |
-| 84 | [Keri Russell](https://en.wikipedia.org/wiki/Keri_Russell) | 33,035 | [Article](https://en.wikipedia.org/wiki/Keri_Russell) |
-| 85 | [Ruaridh Mollica](https://en.wikipedia.org/wiki/Ruaridh_Mollica) | 32,719 | [Article](https://en.wikipedia.org/wiki/Ruaridh_Mollica) |
-| 86 | [Florence Pugh](https://en.wikipedia.org/wiki/Florence_Pugh) | 32,552 | [Article](https://en.wikipedia.org/wiki/Florence_Pugh) |
-| 87 | [Kaley Cuoco](https://en.wikipedia.org/wiki/Kaley_Cuoco) | 32,167 | [Article](https://en.wikipedia.org/wiki/Kaley_Cuoco) |
-| 88 | [Spider-Man: Brand New Day](https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day) | 32,155 | [Article](https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day) |
-| 89 | [Nelson Dilipkumar](https://en.wikipedia.org/wiki/Nelson_Dilipkumar) | 31,952 | [Article](https://en.wikipedia.org/wiki/Nelson_Dilipkumar) |
-| 90 | [Jerry Hall](https://en.wikipedia.org/wiki/Jerry_Hall) | 31,906 | [Article](https://en.wikipedia.org/wiki/Jerry_Hall) |
-| 91 | [Paul McCartney](https://en.wikipedia.org/wiki/Paul_McCartney) | 31,746 | [Article](https://en.wikipedia.org/wiki/Paul_McCartney) |
-| 92 | [Adele](https://en.wikipedia.org/wiki/Adele) | 31,714 | [Article](https://en.wikipedia.org/wiki/Adele) |
-| 93 | [Survivor 51](https://en.wikipedia.org/wiki/Survivor_51) | 31,603 | [Article](https://en.wikipedia.org/wiki/Survivor_51) |
-| 94 | [Sally Rooney](https://en.wikipedia.org/wiki/Sally_Rooney) | 30,350 | [Article](https://en.wikipedia.org/wiki/Sally_Rooney) |
-| 95 | [Mackenzie Davis](https://en.wikipedia.org/wiki/Mackenzie_Davis) | 30,002 | [Article](https://en.wikipedia.org/wiki/Mackenzie_Davis) |
-| 96 | [Buddy (2026 film)](https://en.wikipedia.org/wiki/Buddy_(2026_film)) | 29,935 | [Article](https://en.wikipedia.org/wiki/Buddy_(2026_film)) |
-| 97 | [Robin Givens](https://en.wikipedia.org/wiki/Robin_Givens) | 29,645 | [Article](https://en.wikipedia.org/wiki/Robin_Givens) |
-| 98 | [Andy Harris (politician)](https://en.wikipedia.org/wiki/Andy_Harris_(politician)) | 29,550 | [Article](https://en.wikipedia.org/wiki/Andy_Harris_(politician)) |
-| 99 | [Dancing with the Stars (American TV series) season 35](https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_35) | 29,373 | [Article](https://en.wikipedia.org/wiki/Dancing_with_the_Stars_(American_TV_series)_season_35) |
-| 100 | [Other Mommy](https://en.wikipedia.org/wiki/Other_Mommy) | 29,360 | [Article](https://en.wikipedia.org/wiki/Other_Mommy) |
+| 1 | [Main Page](https://en.wikipedia.org/wiki/Main_Page) | 3,718,976 | [Article](https://en.wikipedia.org/wiki/Main_Page) |
+| 2 | [Special:Search](https://en.wikipedia.org/wiki/Special:Search) | 652,805 | [Article](https://en.wikipedia.org/wiki/Special:Search) |
+| 3 | [Katie Zacharia](https://en.wikipedia.org/wiki/Katie_Zacharia) | 554,790 | [Article](https://en.wikipedia.org/wiki/Katie_Zacharia) |
+| 4 | [Wikipedia:Featured pictures](https://en.wikipedia.org/wiki/Wikipedia:Featured_pictures) | 546,113 | [Article](https://en.wikipedia.org/wiki/Wikipedia:Featured_pictures) |
+| 5 | [Jailer 2](https://en.wikipedia.org/wiki/Jailer_2) | 360,505 | [Article](https://en.wikipedia.org/wiki/Jailer_2) |
+| 6 | [You Can See Everything](https://en.wikipedia.org/wiki/You_Can_See_Everything) | 225,682 | [Article](https://en.wikipedia.org/wiki/You_Can_See_Everything) |
+| 7 | [Elizabeth Holmes](https://en.wikipedia.org/wiki/Elizabeth_Holmes) | 224,724 | [Article](https://en.wikipedia.org/wiki/Elizabeth_Holmes) |
+| 8 | [Street Fighter (2026 film)](https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)) | 201,549 | [Article](https://en.wikipedia.org/wiki/Street_Fighter_(2026_film)) |
+| 9 | [Deva (composer)](https://en.wikipedia.org/wiki/Deva_(composer)) | 191,404 | [Article](https://en.wikipedia.org/wiki/Deva_(composer)) |
+| 10 | [Kaviya Maran](https://en.wikipedia.org/wiki/Kaviya_Maran) | 186,969 | [Article](https://en.wikipedia.org/wiki/Kaviya_Maran) |
+| 11 | [Karoline Leavitt](https://en.wikipedia.org/wiki/Karoline_Leavitt) | 126,539 | [Article](https://en.wikipedia.org/wiki/Karoline_Leavitt) |
+| 12 | [Anirudh Ravichander](https://en.wikipedia.org/wiki/Anirudh_Ravichander) | 124,792 | [Article](https://en.wikipedia.org/wiki/Anirudh_Ravichander) |
+| 13 | [Crystal Lake (TV series)](https://en.wikipedia.org/wiki/Crystal_Lake_(TV_series)) | 122,467 | [Article](https://en.wikipedia.org/wiki/Crystal_Lake_(TV_series)) |
+| 14 | [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) | 122,137 | [Article](https://en.wikipedia.org/wiki/Deaths_in_2026) |
+| 15 | [Kalanithi Maran](https://en.wikipedia.org/wiki/Kalanithi_Maran) | 100,242 | [Article](https://en.wikipedia.org/wiki/Kalanithi_Maran) |
+| 16 | [Call of Duty: Modern Warfare 4](https://en.wikipedia.org/wiki/Call_of_Duty:_Modern_Warfare_4) | 99,074 | [Article](https://en.wikipedia.org/wiki/Call_of_Duty:_Modern_Warfare_4) |
+| 17 | [Ansel Adams](https://en.wikipedia.org/wiki/Ansel_Adams) | 97,321 | [Article](https://en.wikipedia.org/wiki/Ansel_Adams) |
+| 18 | [Carrie (miniseries)](https://en.wikipedia.org/wiki/Carrie_(miniseries)) | 85,691 | [Article](https://en.wikipedia.org/wiki/Carrie_(miniseries)) |
+| 19 | [Whalefall (film)](https://en.wikipedia.org/wiki/Whalefall_(film)) | 85,664 | [Article](https://en.wikipedia.org/wiki/Whalefall_(film)) |
+| 20 | [Lyn May](https://en.wikipedia.org/wiki/Lyn_May) | 85,422 | [Article](https://en.wikipedia.org/wiki/Lyn_May) |
+| 21 | [Shaun Wright-Phillips](https://en.wikipedia.org/wiki/Shaun_Wright-Phillips) | 82,741 | [Article](https://en.wikipedia.org/wiki/Shaun_Wright-Phillips) |
+| 22 | [Nathan Fielder](https://en.wikipedia.org/wiki/Nathan_Fielder) | 79,689 | [Article](https://en.wikipedia.org/wiki/Nathan_Fielder) |
+| 23 | [Tenzing Norgay](https://en.wikipedia.org/wiki/Tenzing_Norgay) | 79,416 | [Article](https://en.wikipedia.org/wiki/Tenzing_Norgay) |
+| 24 | [RJ Mitte](https://en.wikipedia.org/wiki/RJ_Mitte) | 77,829 | [Article](https://en.wikipedia.org/wiki/RJ_Mitte) |
+| 25 | [.xxx](https://en.wikipedia.org/wiki/.xxx) | 75,233 | [Article](https://en.wikipedia.org/wiki/.xxx) |
+| 26 | [Love of Your Life (film)](https://en.wikipedia.org/wiki/Love_of_Your_Life_(film)) | 75,112 | [Article](https://en.wikipedia.org/wiki/Love_of_Your_Life_(film)) |
+| 27 | [Below (miniseries)](https://en.wikipedia.org/wiki/Below_(miniseries)) | 72,228 | [Article](https://en.wikipedia.org/wiki/Below_(miniseries)) |
+| 28 | [VisionQuest](https://en.wikipedia.org/wiki/VisionQuest) | 69,228 | [Article](https://en.wikipedia.org/wiki/VisionQuest) |
+| 29 | [Anthony Scaramucci](https://en.wikipedia.org/wiki/Anthony_Scaramucci) | 68,143 | [Article](https://en.wikipedia.org/wiki/Anthony_Scaramucci) |
+| 30 | [The Diplomat (American TV series)](https://en.wikipedia.org/wiki/The_Diplomat_(American_TV_series)) | 65,156 | [Article](https://en.wikipedia.org/wiki/The_Diplomat_(American_TV_series)) |
+| 31 | [XXX (2002 film)](https://en.wikipedia.org/wiki/XXX_(2002_film)) | 65,097 | [Article](https://en.wikipedia.org/wiki/XXX_(2002_film)) |
+| 32 | [Lizzie Borden](https://en.wikipedia.org/wiki/Lizzie_Borden) | 64,308 | [Article](https://en.wikipedia.org/wiki/Lizzie_Borden) |
+| 33 | [White House Press Secretary](https://en.wikipedia.org/wiki/White_House_Press_Secretary) | 63,750 | [Article](https://en.wikipedia.org/wiki/White_House_Press_Secretary) |
+| 34 | [Limonene](https://en.wikipedia.org/wiki/Limonene) | 63,446 | [Article](https://en.wikipedia.org/wiki/Limonene) |
+| 35 | [Jaime Winstone](https://en.wikipedia.org/wiki/Jaime_Winstone) | 61,619 | [Article](https://en.wikipedia.org/wiki/Jaime_Winstone) |
+| 36 | [Daniel Dubois](https://en.wikipedia.org/wiki/Daniel_Dubois) | 60,999 | [Article](https://en.wikipedia.org/wiki/Daniel_Dubois) |
+| 37 | [Elon Musk](https://en.wikipedia.org/wiki/Elon_Musk) | 60,729 | [Article](https://en.wikipedia.org/wiki/Elon_Musk) |
+| 38 | [Animals (2026 film)](https://en.wikipedia.org/wiki/Animals_(2026_film)) | 59,431 | [Article](https://en.wikipedia.org/wiki/Animals_(2026_film)) |
+| 39 | [Digger (2026 film)](https://en.wikipedia.org/wiki/Digger_(2026_film)) | 56,980 | [Article](https://en.wikipedia.org/wiki/Digger_(2026_film)) |
+| 40 | [Norm Macdonald](https://en.wikipedia.org/wiki/Norm_Macdonald) | 55,697 | [Article](https://en.wikipedia.org/wiki/Norm_Macdonald) |
+| 41 | [Miranda Hart](https://en.wikipedia.org/wiki/Miranda_Hart) | 55,311 | [Article](https://en.wikipedia.org/wiki/Miranda_Hart) |
+| 42 | [Ted Kaczynski](https://en.wikipedia.org/wiki/Ted_Kaczynski) | 54,027 | [Article](https://en.wikipedia.org/wiki/Ted_Kaczynski) |
+| 43 | [East of Eden (novel)](https://en.wikipedia.org/wiki/East_of_Eden_(novel)) | 52,482 | [Article](https://en.wikipedia.org/wiki/East_of_Eden_(novel)) |
+| 44 | [Portal:Current events](https://en.wikipedia.org/wiki/Portal:Current_events) | 52,169 | [Article](https://en.wikipedia.org/wiki/Portal:Current_events) |
+| 45 | [Neatsville, Kentucky](https://en.wikipedia.org/wiki/Neatsville,_Kentucky) | 51,740 | [Article](https://en.wikipedia.org/wiki/Neatsville,_Kentucky) |
+| 46 | [East of Eden (2026 miniseries)](https://en.wikipedia.org/wiki/East_of_Eden_(2026_miniseries)) | 51,520 | [Article](https://en.wikipedia.org/wiki/East_of_Eden_(2026_miniseries)) |
+| 47 | [Steve Young](https://en.wikipedia.org/wiki/Steve_Young) | 50,879 | [Article](https://en.wikipedia.org/wiki/Steve_Young) |
+| 48 | [Kimberly Guilfoyle](https://en.wikipedia.org/wiki/Kimberly_Guilfoyle) | 50,255 | [Article](https://en.wikipedia.org/wiki/Kimberly_Guilfoyle) |
+| 49 | [Mike Tyson](https://en.wikipedia.org/wiki/Mike_Tyson) | 49,676 | [Article](https://en.wikipedia.org/wiki/Mike_Tyson) |
+| 50 | [Drishyam: The Conclusion](https://en.wikipedia.org/wiki/Drishyam:_The_Conclusion) | 49,520 | [Article](https://en.wikipedia.org/wiki/Drishyam:_The_Conclusion) |
+| 51 | [Theranos](https://en.wikipedia.org/wiki/Theranos) | 49,101 | [Article](https://en.wikipedia.org/wiki/Theranos) |
+| 52 | [Ian Wright](https://en.wikipedia.org/wiki/Ian_Wright) | 47,977 | [Article](https://en.wikipedia.org/wiki/Ian_Wright) |
+| 53 | [The Devils (film)](https://en.wikipedia.org/wiki/The_Devils_(film)) | 47,707 | [Article](https://en.wikipedia.org/wiki/The_Devils_(film)) |
+| 54 | [XXXX (beer)](https://en.wikipedia.org/wiki/XXXX_(beer)) | 47,574 | [Article](https://en.wikipedia.org/wiki/XXXX_(beer)) |
+| 55 | [Abdul El-Sayed](https://en.wikipedia.org/wiki/Abdul_El-Sayed) | 45,979 | [Article](https://en.wikipedia.org/wiki/Abdul_El-Sayed) |
+| 56 | [Bigg Boss (Hindi TV series) season 20](https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20) | 45,836 | [Article](https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20) |
+| 57 | [Jailer (2023 Tamil film)](https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)) | 44,480 | [Article](https://en.wikipedia.org/wiki/Jailer_(2023_Tamil_film)) |
+| 58 | [2026 Silver Rail Elementary School shooting](https://en.wikipedia.org/wiki/2026_Silver_Rail_Elementary_School_shooting) | 42,214 | [Article](https://en.wikipedia.org/wiki/2026_Silver_Rail_Elementary_School_shooting) |
+| 59 | [Sunny Balwani](https://en.wikipedia.org/wiki/Sunny_Balwani) | 42,167 | [Article](https://en.wikipedia.org/wiki/Sunny_Balwani) |
+| 60 | [Linda Cardellini](https://en.wikipedia.org/wiki/Linda_Cardellini) | 41,867 | [Article](https://en.wikipedia.org/wiki/Linda_Cardellini) |
+| 60 | [Keri Russell](https://en.wikipedia.org/wiki/Keri_Russell) | 41,867 | [Article](https://en.wikipedia.org/wiki/Keri_Russell) |
+| 62 | [Spider-Man: Brand New Day](https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day) | 41,788 | [Article](https://en.wikipedia.org/wiki/Spider-Man:_Brand_New_Day) |
+| 63 | [Josh Hartnett](https://en.wikipedia.org/wiki/Josh_Hartnett) | 41,309 | [Article](https://en.wikipedia.org/wiki/Josh_Hartnett) |
+| 64 | [Ray Winstone](https://en.wikipedia.org/wiki/Ray_Winstone) | 40,290 | [Article](https://en.wikipedia.org/wiki/Ray_Winstone) |
+| 65 | [Karine Jean-Pierre](https://en.wikipedia.org/wiki/Karine_Jean-Pierre) | 40,088 | [Article](https://en.wikipedia.org/wiki/Karine_Jean-Pierre) |
+| 66 | [Tommy Carr (American football)](https://en.wikipedia.org/wiki/Tommy_Carr_(American_football)) | 39,800 | [Article](https://en.wikipedia.org/wiki/Tommy_Carr_(American_football)) |
+| 67 | [Michael Forest](https://en.wikipedia.org/wiki/Michael_Forest) | 39,508 | [Article](https://en.wikipedia.org/wiki/Michael_Forest) |
+| 68 | [Clayface (film)](https://en.wikipedia.org/wiki/Clayface_(film)) | 39,451 | [Article](https://en.wikipedia.org/wiki/Clayface_(film)) |
+| 69 | [The Celebrity Traitors series 2](https://en.wikipedia.org/wiki/The_Celebrity_Traitors_series_2) | 38,856 | [Article](https://en.wikipedia.org/wiki/The_Celebrity_Traitors_series_2) |
+| 70 | [Rajinikanth](https://en.wikipedia.org/wiki/Rajinikanth) | 38,830 | [Article](https://en.wikipedia.org/wiki/Rajinikanth) |
+| 71 | [XNXX](https://en.wikipedia.org/wiki/XNXX) | 38,231 | [Article](https://en.wikipedia.org/wiki/XNXX) |
+| 72 | [XXX (Kendrick Lamar song)](https://en.wikipedia.org/wiki/XXX_(Kendrick_Lamar_song)) | 37,669 | [Article](https://en.wikipedia.org/wiki/XXX_(Kendrick_Lamar_song)) |
+| 73 | [Neha Bora](https://en.wikipedia.org/wiki/Neha_Bora) | 37,371 | [Article](https://en.wikipedia.org/wiki/Neha_Bora) |
+| 74 | [Avatar: Seven Havens](https://en.wikipedia.org/wiki/Avatar:_Seven_Havens) | 36,980 | [Article](https://en.wikipedia.org/wiki/Avatar:_Seven_Havens) |
+| 75 | [Sonay Kartal](https://en.wikipedia.org/wiki/Sonay_Kartal) | 36,896 | [Article](https://en.wikipedia.org/wiki/Sonay_Kartal) |
+| 76 | [Anna's Archive](https://en.wikipedia.org/wiki/Anna's_Archive) | 36,873 | [Article](https://en.wikipedia.org/wiki/Anna's_Archive) |
+| 77 | [Amanda Seyfried](https://en.wikipedia.org/wiki/Amanda_Seyfried) | 36,864 | [Article](https://en.wikipedia.org/wiki/Amanda_Seyfried) |
+| 78 | [Callina Liang](https://en.wikipedia.org/wiki/Callina_Liang) | 36,788 | [Article](https://en.wikipedia.org/wiki/Callina_Liang) |
+| 79 | [Edmund Hillary](https://en.wikipedia.org/wiki/Edmund_Hillary) | 36,762 | [Article](https://en.wikipedia.org/wiki/Edmund_Hillary) |
+| 80 | [Fabio Wardley](https://en.wikipedia.org/wiki/Fabio_Wardley) | 36,711 | [Article](https://en.wikipedia.org/wiki/Fabio_Wardley) |
+| 81 | [Timothy Busfield](https://en.wikipedia.org/wiki/Timothy_Busfield) | 36,708 | [Article](https://en.wikipedia.org/wiki/Timothy_Busfield) |
+| 82 | [Hyron Andrews](https://en.wikipedia.org/wiki/Hyron_Andrews) | 35,681 | [Article](https://en.wikipedia.org/wiki/Hyron_Andrews) |
+| 83 | [Florence Pugh](https://en.wikipedia.org/wiki/Florence_Pugh) | 35,463 | [Article](https://en.wikipedia.org/wiki/Florence_Pugh) |
+| 84 | [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) | 35,457 | [Article](https://en.wikipedia.org/wiki/ChatGPT) |
+| 85 | [YouTube](https://en.wikipedia.org/wiki/YouTube) | 35,144 | [Article](https://en.wikipedia.org/wiki/YouTube) |
+| 86 | [Slow Horses](https://en.wikipedia.org/wiki/Slow_Horses) | 34,793 | [Article](https://en.wikipedia.org/wiki/Slow_Horses) |
+| 87 | [Ilhan Omar](https://en.wikipedia.org/wiki/Ilhan_Omar) | 34,652 | [Article](https://en.wikipedia.org/wiki/Ilhan_Omar) |
+| 88 | [Donald Trump](https://en.wikipedia.org/wiki/Donald_Trump) | 34,177 | [Article](https://en.wikipedia.org/wiki/Donald_Trump) |
+| 89 | [Nayyi Navelli](https://en.wikipedia.org/wiki/Nayyi_Navelli) | 33,729 | [Article](https://en.wikipedia.org/wiki/Nayyi_Navelli) |
+| 90 | [Resident Evil (2026 film)](https://en.wikipedia.org/wiki/Resident_Evil_(2026_film)) | 33,644 | [Article](https://en.wikipedia.org/wiki/Resident_Evil_(2026_film)) |
+| 91 | [WrestleDream (2026)](https://en.wikipedia.org/wiki/WrestleDream_(2026)) | 33,092 | [Article](https://en.wikipedia.org/wiki/WrestleDream_(2026)) |
+| 92 | [2026 United States elections](https://en.wikipedia.org/wiki/2026_United_States_elections) | 33,018 | [Article](https://en.wikipedia.org/wiki/2026_United_States_elections) |
+| 93 | [Backrooms (film)](https://en.wikipedia.org/wiki/Backrooms_(film)) | 32,735 | [Article](https://en.wikipedia.org/wiki/Backrooms_(film)) |
+| 94 | [Strictly Come Dancing series 24](https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24) | 32,658 | [Article](https://en.wikipedia.org/wiki/Strictly_Come_Dancing_series_24) |
+| 95 | [Buddy (2026 film)](https://en.wikipedia.org/wiki/Buddy_(2026_film)) | 32,651 | [Article](https://en.wikipedia.org/wiki/Buddy_(2026_film)) |
+| 96 | [Tenzing (film)](https://en.wikipedia.org/wiki/Tenzing_(film)) | 32,597 | [Article](https://en.wikipedia.org/wiki/Tenzing_(film)) |
+| 97 | [James Blunt](https://en.wikipedia.org/wiki/James_Blunt) | 32,499 | [Article](https://en.wikipedia.org/wiki/James_Blunt) |
+| 98 | [Nelson Dilipkumar](https://en.wikipedia.org/wiki/Nelson_Dilipkumar) | 32,395 | [Article](https://en.wikipedia.org/wiki/Nelson_Dilipkumar) |
+| 99 | [Murasoli Maran](https://en.wikipedia.org/wiki/Murasoli_Maran) | 32,174 | [Article](https://en.wikipedia.org/wiki/Murasoli_Maran) |
+| 100 | [Jerry Hall](https://en.wikipedia.org/wiki/Jerry_Hall) | 31,736 | [Article](https://en.wikipedia.org/wiki/Jerry_Hall) |
