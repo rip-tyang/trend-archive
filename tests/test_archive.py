@@ -542,6 +542,15 @@ class TestBackfill(unittest.TestCase):
         self.assertEqual([e["id"] for e in events], ["2", "1"])  # featured ignored, sorted by 24h volume
         self.assertIsNone(events[0]["marketCount"])
         self.assertEqual(events[0]["markets"][0]["volumeNum"], 5.0)
+    def test_polymarket_homepage_parse_streamed_payload(self):
+        query = {"queryKey": ["events", "homepageFilters", False, None, None, None, "volume_24hr", "active", None, "0", "en"],
+                 "state": {"data": {"pages": [{"events": [{"id": "7", "slug": "s", "title": "T", "volume24hr": 1.0, "markets": []}]}]}}}
+        payload = 'x:{"queries":' + json.dumps([query]) + '}'
+        half = len(payload) // 2
+        from bs4 import BeautifulSoup
+        html = "".join(f"<script>self.__next_f.push({json.dumps([1, part])})</script>" for part in (payload[:half], payload[half:]))
+        events = backfill._parse_polymarket_homepage(BeautifulSoup(html, "html.parser"))
+        self.assertEqual([e["id"] for e in events], ["7"])
 
 if __name__ == "__main__":
     unittest.main()

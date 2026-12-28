@@ -360,12 +360,32 @@ def backfill_stock(start: date, end: date) -> None:
         YahooFinanceAPI._write_md_for_date(loc, stocks)
 
 
+def _polymarket_queries(soup: BeautifulSoup) -> list:
+    # Until late June 2026 the React Query state is in __NEXT_DATA__; after that the site
+    # streams it in self.__next_f.push([1, "..."]) chunks, where it appears as "queries":[...]
+    next_data = soup.find('script', id='__NEXT_DATA__')
+    if next_data:
+        return json.loads(next_data.text)['props']['pageProps']['dehydratedState']['queries']
+    chunks = []
+    for script in soup.find_all('script'):
+        match = re.match(r'\s*self\.__next_f\.push\((\[.*\])\)\s*;?\s*$', script.string or '', re.S)
+        if match:
+            chunk = json.loads(match.group(1))
+            if len(chunk) > 1 and isinstance(chunk[1], str):
+                chunks.append(chunk[1])
+    stream = ''.join(chunks)
+    decoder = json.JSONDecoder()
+    queries = []
+    for match in re.finditer(r'"queries":\[', stream):
+        queries += decoder.raw_decode(stream, match.end() - 1)[0]
+    return queries
+
+
 def _parse_polymarket_homepage(soup: BeautifulSoup) -> list:
-    # The homepage embeds its first page of events sorted by 24h volume in __NEXT_DATA__,
-    # each with up to 5 markets. Markets there carry volume_num instead of volumeNum.
-    next_data = json.loads(soup.find('script', id='__NEXT_DATA__').text)
+    # The homepage embeds its first page of events sorted by 24h volume, each with up to
+    # 5 markets. Markets there carry volume_num instead of volumeNum.
     events = []
-    for query in next_data['props']['pageProps']['dehydratedState']['queries']:
+    for query in _polymarket_queries(soup):
         key = query.get('queryKey') or []
         if key[:2] == ['events', 'homepageFilters'] and 'volume_24hr' in key:
             for page in query['state']['data']['pages']:
