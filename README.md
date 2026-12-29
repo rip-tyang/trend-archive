@@ -254,7 +254,7 @@ How close a backfilled day is to a daily snapshot depends on the source:
 
 | Source | Backfilled from | Differences from a daily snapshot |
 | :--- | :--- | :--- |
-| Wikipedia | Wikimedia pageviews API | None |
+| Wikipedia | Wikimedia pageviews API | None, except on the ~150 days (2020-2025) where Wikimedia has no all-access top list: those sum the desktop, mobile-web and mobile-app top lists, which matches 99-100 of the top 100 articles |
 | CryptoFearGreed | alternative.me full history (`limit=0`) | No `time_until_update` |
 | HuggingFacePapers | `daily_papers?date=` for the day, topped up from earlier days to 50 papers | Upvotes and comments are counts at backfill time; ordered by upvotes |
 | Weibo | [iiecho1/hot_searches_for_apps](https://github.com/iiecho1/hot_searches_for_apps) (first snapshot of the next Beijing day, about 11:00 New York time) | No `num`, `tag` or `raw` |

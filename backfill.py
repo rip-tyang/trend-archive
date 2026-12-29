@@ -41,10 +41,34 @@ def _missing_days(api: type, start: date, end: date) -> List[date]:
     return [day for day in _days(start, end) if not api.has_data(day)]
 
 
+WIKIPEDIA_ACCESS_TYPES = ['desktop', 'mobile-web', 'mobile-app']
+
+
+def _wikipedia_top_by_access_sum(day: date) -> Optional[list]:
+    # Wikimedia skipped the all-access top list on some days; the per-access-type lists
+    # (top 1000 each) still exist, and summing them approximates all-access closely
+    views: Dict[str, int] = {}
+    for access in WIKIPEDIA_ACCESS_TYPES:
+        url = f'{WikipediaAPI.BASE_URL.rsplit("/", 1)[0]}/{access}/{day:%Y/%m/%d}'
+        try:
+            json_data = WikipediaAPI._get_json(url, headers=WikipediaAPI.WIKI_HEADERS)
+        except ValueError as e:
+            if 'Status code: 404' in str(e):
+                return None
+            raise
+        if not json_data.get('items'):
+            return None
+        for item in json_data['items'][0].get('articles', []):
+            views[item['article']] = views.get(item['article'], 0) + item.get('views', 0)
+    ranked = sorted(views.items(), key=lambda kv: -kv[1])
+    raw = [{'article': article, 'views': count, 'rank': rank} for rank, (article, count) in enumerate(ranked, 1)]
+    return WikipediaAPI._parse_articles(raw)
+
+
 def backfill_wikipedia(start: date, end: date) -> None:
     # Folders are named after the day the views are for, same as the daily run
     for day in _missing_days(WikipediaAPI, start, end):
-        articles = WikipediaAPI.get_top_pageviews(day)
+        articles = WikipediaAPI.get_top_pageviews(day) or _wikipedia_top_by_access_sum(day)
         if articles is None:
             print(f'[Wikipedia] No pageviews for {day}', file=sys.stderr)
             continue

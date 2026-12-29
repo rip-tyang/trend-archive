@@ -439,6 +439,27 @@ class TestBackfill(unittest.TestCase):
         self.assertEqual(data[0]["value"], "11")  # 2026-03-20 is 11 days before 03-31
         self.assertEqual(data[-1]["value"], "40")
 
+    def test_wikipedia_falls_back_to_access_type_sum(self):
+        lists = {
+            "desktop": [{"article": "A", "views": 10}, {"article": "B", "views": 50}],
+            "mobile-web": [{"article": "A", "views": 30}, {"article": "C", "views": 5}],
+            "mobile-app": [{"article": "A", "views": 1}],
+        }
+
+        def fake_get_json(url, headers=None):
+            access = url.split("/")[-4]
+            if access == "all-access":
+                raise ValueError("Status code: 404, url: " + url)
+            return {"items": [{"articles": lists[access]}]}
+
+        with patch.object(WikipediaAPI, "_get_json", side_effect=fake_get_json), \
+             patch.object(WikipediaAPI, "has_data", return_value=False), \
+             patch("backfill.write_raw_data") as mock_write, \
+             patch.object(WikipediaAPI, "_write_md_for_date"):
+            backfill.backfill_wikipedia(date(2021, 1, 5), date(2021, 1, 5))
+        articles = mock_write.call_args.args[0]
+        self.assertEqual([(a["rank"], a["article"], a["views"]) for a in articles], [(1, "B", 50), (2, "A", 41), (3, "C", 5)])
+
     def test_hf_papers_fills_from_earlier_days(self):
         lists = {"2026-03-02": [{"paper": {"id": "a"}}], "2026-03-01": [], "2026-02-28": [{"paper": {"id": f"b{i}"}} for i in range(60)]}
         with patch.object(HuggingFacePapersAPI, "_get_json", side_effect=lambda url: lists.get(url[-10:], [])), \
