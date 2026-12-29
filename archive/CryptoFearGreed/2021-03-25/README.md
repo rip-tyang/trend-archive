@@ -1,0 +1,38 @@
+# Crypto Fear & Greed Index
+
+> **Current Sentiment**: **Greed** (Score: **60** / 100)
+
+## Historical Trend (Last 30 Days)
+
+| Date | Score (0-100) | Classification |
+| --- | --- | --- |
+| 2021-03-24 | 60 | Greed |
+| 2021-03-23 | 65 | Greed |
+| 2021-03-22 | 66 | Greed |
+| 2021-03-21 | 70 | Greed |
+| 2021-03-20 | 73 | Greed |
+| 2021-03-19 | 75 | Greed |
+| 2021-03-18 | 71 | Greed |
+| 2021-03-17 | 72 | Greed |
+| 2021-03-16 | 71 | Greed |
+| 2021-03-15 | 71 | Greed |
+| 2021-03-14 | 76 | Extreme Greed |
+| 2021-03-13 | 78 | Extreme Greed |
+| 2021-03-12 | 74 | Greed |
+| 2021-03-11 | 70 | Greed |
+| 2021-03-10 | 73 | Greed |
+| 2021-03-09 | 68 | Greed |
+| 2021-03-08 | 81 | Extreme Greed |
+| 2021-03-07 | 81 | Extreme Greed |
+| 2021-03-06 | 76 | Extreme Greed |
+| 2021-03-05 | 77 | Extreme Greed |
+| 2021-03-04 | 77 | Extreme Greed |
+| 2021-03-03 | 84 | Extreme Greed |
+| 2021-03-02 | 78 | Extreme Greed |
+| 2021-03-01 | 78 | Extreme Greed |
+| 2021-02-28 | 38 | Fear |
+| 2021-02-27 | 55 | Greed |
+| 2021-02-26 | 56 | Greed |
+| 2021-02-25 | 55 | Greed |
+| 2021-02-24 | 79 | Extreme Greed |
+| 2021-02-23 | 76 | Extreme Greed |

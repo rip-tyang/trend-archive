@@ -1,0 +1,38 @@
+# Crypto Fear & Greed Index
+
+> **Current Sentiment**: **Extreme Fear** (Score: **23** / 100)
+
+## Historical Trend (Last 30 Days)
+
+| Date | Score (0-100) | Classification |
+| --- | --- | --- |
+| 2022-09-04 | 23 | Extreme Fear |
+| 2022-09-03 | 20 | Extreme Fear |
+| 2022-09-02 | 21 | Extreme Fear |
+| 2022-09-01 | 25 | Extreme Fear |
+| 2022-08-31 | 20 | Extreme Fear |
+| 2022-08-30 | 23 | Extreme Fear |
+| 2022-08-29 | 27 | Fear |
+| 2022-08-28 | 24 | Extreme Fear |
+| 2022-08-27 | 28 | Fear |
+| 2022-08-26 | 28 | Fear |
+| 2022-08-25 | 27 | Fear |
+| 2022-08-24 | 25 | Extreme Fear |
+| 2022-08-23 | 25 | Extreme Fear |
+| 2022-08-22 | 28 | Fear |
+| 2022-08-21 | 29 | Fear |
+| 2022-08-20 | 27 | Fear |
+| 2022-08-19 | 29 | Fear |
+| 2022-08-18 | 33 | Fear |
+| 2022-08-17 | 30 | Fear |
+| 2022-08-16 | 41 | Fear |
+| 2022-08-15 | 44 | Fear |
+| 2022-08-14 | 45 | Fear |
+| 2022-08-13 | 47 | Neutral |
+| 2022-08-12 | 46 | Fear |
+| 2022-08-11 | 42 | Fear |
+| 2022-08-10 | 41 | Fear |
+| 2022-08-09 | 31 | Fear |
+| 2022-08-08 | 42 | Fear |
+| 2022-08-07 | 30 | Fear |
+| 2022-08-06 | 30 | Fear |

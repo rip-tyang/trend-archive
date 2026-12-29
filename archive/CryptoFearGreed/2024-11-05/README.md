@@ -1,0 +1,37 @@
+# Crypto Fear & Greed Index
+
+> **Current Sentiment**: **Greed** (Score: **70** / 100)
+
+## Historical Trend (Last 30 Days)
+
+| Date | Score (0-100) | Classification |
+| --- | --- | --- |
+| 2024-11-04 | 70 | Greed |
+| 2024-11-03 | 70 | Greed |
+| 2024-11-02 | 74 | Greed |
+| 2024-11-01 | 72 | Greed |
+| 2024-10-31 | 75 | Greed |
+| 2024-10-30 | 77 | Extreme Greed |
+| 2024-10-29 | 77 | Extreme Greed |
+| 2024-10-28 | 72 | Greed |
+| 2024-10-27 | 72 | Greed |
+| 2024-10-26 | 74 | Greed |
+| 2024-10-24 | 72 | Greed |
+| 2024-10-23 | 69 | Greed |
+| 2024-10-22 | 71 | Greed |
+| 2024-10-21 | 70 | Greed |
+| 2024-10-20 | 72 | Greed |
+| 2024-10-19 | 73 | Greed |
+| 2024-10-18 | 72 | Greed |
+| 2024-10-17 | 73 | Greed |
+| 2024-10-16 | 71 | Greed |
+| 2024-10-15 | 73 | Greed |
+| 2024-10-14 | 65 | Greed |
+| 2024-10-13 | 48 | Neutral |
+| 2024-10-12 | 50 | Neutral |
+| 2024-10-11 | 49 | Neutral |
+| 2024-10-10 | 32 | Fear |
+| 2024-10-09 | 39 | Fear |
+| 2024-10-08 | 49 | Neutral |
+| 2024-10-07 | 49 | Neutral |
+| 2024-10-06 | 50 | Neutral |

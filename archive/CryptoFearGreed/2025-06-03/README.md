@@ -1,0 +1,38 @@
+# Crypto Fear & Greed Index
+
+> **Current Sentiment**: **Greed** (Score: **64** / 100)
+
+## Historical Trend (Last 30 Days)
+
+| Date | Score (0-100) | Classification |
+| --- | --- | --- |
+| 2025-06-02 | 64 | Greed |
+| 2025-06-01 | 64 | Greed |
+| 2025-05-31 | 56 | Greed |
+| 2025-05-30 | 50 | Neutral |
+| 2025-05-29 | 60 | Greed |
+| 2025-05-28 | 74 | Greed |
+| 2025-05-27 | 71 | Greed |
+| 2025-05-26 | 74 | Greed |
+| 2025-05-25 | 73 | Greed |
+| 2025-05-24 | 74 | Greed |
+| 2025-05-23 | 66 | Greed |
+| 2025-05-22 | 78 | Extreme Greed |
+| 2025-05-21 | 72 | Greed |
+| 2025-05-20 | 70 | Greed |
+| 2025-05-19 | 71 | Greed |
+| 2025-05-18 | 74 | Greed |
+| 2025-05-17 | 74 | Greed |
+| 2025-05-16 | 74 | Greed |
+| 2025-05-15 | 71 | Greed |
+| 2025-05-14 | 70 | Greed |
+| 2025-05-13 | 73 | Greed |
+| 2025-05-12 | 70 | Greed |
+| 2025-05-11 | 70 | Greed |
+| 2025-05-10 | 70 | Greed |
+| 2025-05-09 | 70 | Greed |
+| 2025-05-08 | 73 | Greed |
+| 2025-05-07 | 65 | Greed |
+| 2025-05-06 | 67 | Greed |
+| 2025-05-05 | 59 | Greed |
+| 2025-05-04 | 52 | Neutral |

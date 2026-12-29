@@ -1,0 +1,38 @@
+# Crypto Fear & Greed Index
+
+> **Current Sentiment**: **Greed** (Score: **55** / 100)
+
+## Historical Trend (Last 30 Days)
+
+| Date | Score (0-100) | Classification |
+| --- | --- | --- |
+| 2023-06-25 | 55 | Greed |
+| 2023-06-24 | 64 | Greed |
+| 2023-06-23 | 62 | Greed |
+| 2023-06-22 | 65 | Greed |
+| 2023-06-21 | 65 | Greed |
+| 2023-06-20 | 59 | Greed |
+| 2023-06-19 | 49 | Neutral |
+| 2023-06-18 | 47 | Neutral |
+| 2023-06-17 | 49 | Neutral |
+| 2023-06-16 | 47 | Neutral |
+| 2023-06-15 | 47 | Neutral |
+| 2023-06-14 | 41 | Fear |
+| 2023-06-13 | 46 | Fear |
+| 2023-06-12 | 45 | Fear |
+| 2023-06-11 | 47 | Neutral |
+| 2023-06-10 | 47 | Neutral |
+| 2023-06-09 | 49 | Neutral |
+| 2023-06-08 | 50 | Neutral |
+| 2023-06-07 | 50 | Neutral |
+| 2023-06-06 | 53 | Neutral |
+| 2023-06-05 | 44 | Fear |
+| 2023-06-04 | 53 | Neutral |
+| 2023-06-03 | 52 | Neutral |
+| 2023-06-02 | 53 | Neutral |
+| 2023-06-01 | 50 | Neutral |
+| 2023-05-31 | 52 | Neutral |
+| 2023-05-30 | 51 | Neutral |
+| 2023-05-29 | 51 | Neutral |
+| 2023-05-28 | 52 | Neutral |
+| 2023-05-27 | 50 | Neutral |
