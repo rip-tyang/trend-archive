@@ -258,7 +258,7 @@ How close a backfilled day is to a daily snapshot depends on the source:
 | CryptoFearGreed | alternative.me full history (`limit=0`) | No `time_until_update` |
 | HuggingFacePapers | `daily_papers?date=` for the day, topped up from earlier days to 50 papers | Upvotes and comments are counts at backfill time; ordered by upvotes |
 | Weibo | [iiecho1/hot_searches_for_apps](https://github.com/iiecho1/hot_searches_for_apps) (first snapshot of the next Beijing day, about 11:00 New York time); before 2023-11 and on its missing days, [justjavac/weibo-trending-hot-search](https://github.com/justjavac/weibo-trending-hot-search) (last snapshot of the Beijing day) | No `num`, `tag` or `raw`; no pinned entry |
-| Baidu | [Allenyep/baidu_hor_rank_crawler](https://github.com/Allenyep/baidu_hor_rank_crawler) (snapshot closest to 08:00 New York time, when the daily run usually happens) | No `heat` or `desc`; before 2022 the board had about 23 entries and no pinned item, and from 2022 to mid-2023 about 31 |
+| Baidu | [Allenyep/baidu_hor_rank_crawler](https://github.com/Allenyep/baidu_hor_rank_crawler) (snapshot closest to 08:00 New York time, when the daily run usually happens) | No `heat` or `desc`; before 2023-11-15 the board had 16-31 entries, and early snapshots (titled `realtime`) have no pinned item |
 | Github | Wayback Machine snapshots of `github.com/trending` closest to 08:00 New York time | Snapshot time differs from the daily run |
 | HuggingFace | Wayback Machine snapshots of the trending models / datasets pages | Datasets are rarely archived, so `trending_dataset.json` is usually empty |
 | Stock | Wayback Machine snapshots of Yahoo's most-active page (same embedded screener records) | Snapshot time differs from the daily run |
