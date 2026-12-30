@@ -151,6 +151,21 @@ WEIBO_ARCHIVE_URL = 'https://raw.githubusercontent.com/iiecho1/hot_searches_for_
 WEIBO_SNAPSHOT_SIZE = 50
 
 
+WEIBO_JUSTJAVAC_URL = 'https://raw.githubusercontent.com/justjavac/weibo-trending-hot-search/master/raw/{day}.json'
+
+
+def _weibo_justjavac_entries(day: date) -> list:
+    # iiecho1 starts in 2023-11; before that use justjavac/weibo-trending-hot-search. Its
+    # file for a Beijing day merges every topic seen that day with the newest snapshot first,
+    # so the first entries are the board at the end of the day (about 11:00 New York time):
+    # a pinned Refer=new_time entry, then ranks 1-50 (Refer=top).
+    text = _get_or_none(WeiboAPI, WEIBO_JUSTJAVAC_URL.format(day=day))
+    words = json.loads(text) if text else []
+    if words and 'Refer=new_time' in words[0]['url']:
+        words = words[1:]
+    return [(w['title'], w['url']) for w in words[:WEIBO_SNAPSHOT_SIZE]]
+
+
 def backfill_weibo(start: date, end: date) -> None:
     # iiecho1/hot_searches_for_apps keeps one file per Beijing day that appends every new
     # topic seen hourly. Its first 50 entries are the day's first full snapshot (ranks 1-50),
@@ -160,6 +175,8 @@ def backfill_weibo(start: date, end: date) -> None:
         url = WEIBO_ARCHIVE_URL.format(source=urllib.parse.quote('微博'), day=day + timedelta(days=1))
         text = _get_or_none(WeiboAPI, url)
         entries = re.findall(r'^\+ \[(.*)\]\((.*)\)$', text or '', re.M)[:WEIBO_SNAPSHOT_SIZE]
+        if not entries:
+            entries = _weibo_justjavac_entries(day)
         if not entries:
             print(f'[Weibo] No archive for {day}', file=sys.stderr)
             continue
@@ -192,7 +209,11 @@ def backfill_baidu(start: date, end: date) -> None:
         for hour in sorted(range(24), key=lambda h: abs(h - target.hour)):
             # Some snapshots are missing or empty; fall back to the next closest hour
             text = _get_or_none(BaiduAPI, BAIDU_ARCHIVE_URL.format(day=target.date(), hour=hour))
-            section = (text or '').split('\n热搜\n', 1)[-1].split('\n\n', 1)[0]
+            # Snapshots before 2022 title the board 'realtime' and have no pinned entry
+            heading = next((h for h in ('热搜', 'realtime') if f'\n{h}\n' in (text or '')), None)
+            if heading is None:
+                continue
+            section = text.split(f'\n{heading}\n', 1)[1].split('\n\n', 1)[0]
             entries = re.findall(r'^\d+\.\[(.*)\]\((.*)\)$', section, re.M)
             if entries:
                 break
@@ -201,7 +222,7 @@ def backfill_baidu(start: date, end: date) -> None:
             continue
         items = [
             {
-                'rank': str(i) if i else '置顶',
+                'rank': str(i + 1) if heading == 'realtime' else (str(i) if i else '置顶'),
                 'title': html.unescape(title).replace('|', '-').replace('\n', ' '),
                 'url': html.unescape(url),
                 'heat': '',

@@ -483,6 +483,22 @@ class TestBackfill(unittest.TestCase):
         self.assertEqual(len(items), backfill.WEIBO_SNAPSHOT_SIZE)
         self.assertEqual((items[0]["rank"], items[0]["word"], items[0]["num"]), (1, "词1", None))
 
+    def test_weibo_falls_back_to_justjavac_without_pinned_entry(self):
+        words = [{"title": "置顶", "url": "/weibo?q=%23x%23&Refer=new_time"}] + \
+                [{"title": f"词{i}", "url": f"/weibo?q=w{i}&Refer=top"} for i in range(1, 80)]
+
+        def fake_get(api, url):
+            return json.dumps(words) if "justjavac" in url and url.endswith("2021-06-01.json") else None
+
+        with patch("backfill._get_or_none", side_effect=fake_get), \
+             patch.object(WeiboAPI, "has_data", return_value=False), \
+             patch("backfill.write_raw_data") as mock_write, \
+             patch.object(WeiboAPI, "_write_md_for_date"):
+            backfill.backfill_weibo(date(2021, 6, 1), date(2021, 6, 1))
+        items = mock_write.call_args.args[0]
+        self.assertEqual(len(items), backfill.WEIBO_SNAPSHOT_SIZE)
+        self.assertEqual((items[0]["rank"], items[0]["word"]), (1, "词1"))
+
     def test_baidu_picks_closest_non_empty_snapshot(self):
         empty = "\n热搜\n\n小说\n"
         full = "\n热搜\n1.[置顶标题](https://www.baidu.com/s?wd=a&amp;sa=fyb_news)\n2.[标题](https://www.baidu.com/s?wd=b)\n\n小说\n1.[书](u)\n"
@@ -499,6 +515,16 @@ class TestBackfill(unittest.TestCase):
         items = mock_write.call_args.args[0]
         self.assertEqual([i["rank"] for i in items], ["置顶", "1"])
         self.assertEqual(items[0]["url"], "https://www.baidu.com/s?wd=a&sa=fyb_news")
+
+    def test_baidu_old_realtime_snapshot_has_no_pinned_entry(self):
+        old = "\nrealtime\n1.[标题一](https://www.baidu.com/s?wd=a)\n2.[标题二](https://www.baidu.com/s?wd=b)\n\nnovel\n1.[书](u)\n"
+        with patch("backfill._get_or_none", return_value=old), \
+             patch.object(BaiduAPI, "has_data", return_value=False), \
+             patch("backfill.write_raw_data") as mock_write, \
+             patch.object(BaiduAPI, "_write_md_for_date"):
+            backfill.backfill_baidu(date(2021, 8, 1), date(2021, 8, 1))
+        items = mock_write.call_args.args[0]
+        self.assertEqual([(i["rank"], i["title"]) for i in items], [("1", "标题一"), ("2", "标题二")])
 
     def test_steam_uses_week_containing_day(self):
         ranks = [

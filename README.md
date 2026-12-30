@@ -257,8 +257,8 @@ How close a backfilled day is to a daily snapshot depends on the source:
 | Wikipedia | Wikimedia pageviews API | None, except on the ~150 days (2020-2025) where Wikimedia has no all-access top list: those sum the desktop, mobile-web and mobile-app top lists, which matches 99-100 of the top 100 articles |
 | CryptoFearGreed | alternative.me full history (`limit=0`) | No `time_until_update` |
 | HuggingFacePapers | `daily_papers?date=` for the day, topped up from earlier days to 50 papers | Upvotes and comments are counts at backfill time; ordered by upvotes |
-| Weibo | [iiecho1/hot_searches_for_apps](https://github.com/iiecho1/hot_searches_for_apps) (first snapshot of the next Beijing day, about 11:00 New York time) | No `num`, `tag` or `raw` |
-| Baidu | [Allenyep/baidu_hor_rank_crawler](https://github.com/Allenyep/baidu_hor_rank_crawler) (snapshot closest to 08:00 New York time, when the daily run usually happens) | No `heat` or `desc` |
+| Weibo | [iiecho1/hot_searches_for_apps](https://github.com/iiecho1/hot_searches_for_apps) (first snapshot of the next Beijing day, about 11:00 New York time); before 2023-11 and on its missing days, [justjavac/weibo-trending-hot-search](https://github.com/justjavac/weibo-trending-hot-search) (last snapshot of the Beijing day) | No `num`, `tag` or `raw`; no pinned entry |
+| Baidu | [Allenyep/baidu_hor_rank_crawler](https://github.com/Allenyep/baidu_hor_rank_crawler) (snapshot closest to 08:00 New York time, when the daily run usually happens) | No `heat` or `desc`; before 2022 the board had about 23 entries and no pinned item, and from 2022 to mid-2023 about 31 |
 | Github | Wayback Machine snapshots of `github.com/trending` closest to 08:00 New York time | Snapshot time differs from the daily run |
 | HuggingFace | Wayback Machine snapshots of the trending models / datasets pages | Datasets are rarely archived, so `trending_dataset.json` is usually empty |
 | Stock | Wayback Machine snapshots of Yahoo's most-active page (same embedded screener records) | Snapshot time differs from the daily run |
